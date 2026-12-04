@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-10">
+    <div class="card shadow-sm border-0 p-4 mb-4 bg-white">
+      <div class="d-flex justify-content-between align-items-start mb-3">
+        <div>
+          <h1 class="fw-bold mb-2">{{ book.title }}</h1>
+          <p class="text-muted mb-0">저자 : {{ book.author }} | 등록자 : <a href="{% url 'accounts:profile' book.user.username %}" class="text-decoration-none">{{ book.user.username }}</a></p>
+        </div>
+        {% if book.category %}
+          <span class="badge bg-light text-danger border border-danger px-3 py-2 fs-6">{{ book.category.name }}</span>
+        {% endif %}
+      </div>
+
+      <div class="my-3 p-3 bg-light rounded" style="white-space: pre-line;">{{ book.description }}</div>
+
+      <p class="fs-5 mb-3"><strong>회원 리뷰 평점 :</strong> <span class="text-success fw-bold">{{ book.review_rank }}</span> / 10</p>
+
+      {% if book.author_info or book.author_works %}
+        <div class="card border p-3 mb-3 bg-light">
+          <h5 class="fw-bold mb-1">{{ book.author }}</h5>
+          {% if book.author_works %}
+            <p class="mb-1 text-secondary"><strong>대표작:</strong> {{ book.author_works }}</p>
+          {% endif %}
+          {% if book.author_info %}
+            <p class="mb-1 text-secondary">{{ book.author_info }}</p>
+          {% endif %}
+          <small class="text-muted mt-1">※ 작가 대표작과 작가 정보는 AI가 생성한 답변으로, 정확하지 않을 수 있습니다.</small>
+        </div>
+      {% endif %}
+
+      <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+        <a href="{% url 'books:index' %}" class="btn btn-primary px-3">BACK</a>
+        {% if user.is_authenticated and user == book.user %}
+          <div class="d-flex gap-2">
+            <a href="{% url 'books:update' book.pk %}" class="btn btn-secondary px-3">UPDATE</a>
+            <form action="{% url 'books:delete' book.pk %}" method="POST" class="d-inline" onsubmit="return confirm('도서를 삭제하시겠습니까? 관련 쓰레드도 모두 삭제됩니다.');">
+              {% csrf_token %}
+              <button type="submit" class="btn btn-danger px-3">DELETE</button>
+            </form>
+          </div>
+        {% endif %}
+      </div>
+    </div>
+
+    <!-- Threads Section -->
+    <div class="card shadow-sm border-0 p-4 bg-white">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h3 class="fw-bold mb-0">Thread</h3>
+        {% if user.is_authenticated %}
+          <a href="{% url 'books:thread_create' book.pk %}" class="btn btn-outline-success btn-sm fw-semibold">
+            + 쓰레드 작성
+          </a>
+        {% endif %}
+      </div>
+
+      <div class="list-group list-group-flush">
+        {% for thread in threads %}
+          <a href="{% url 'books:thread_detail' thread.pk %}" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center py-3">
+            <div>
+              <span class="fw-bold fs-6 text-dark">{{ thread.title }}</span>
+              <span class="text-muted ms-2 small">| {{ thread.user.username }}</span>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+              <span class="small text-muted">독서일: {{ thread.reading_date }}</span>
+              <span class="badge bg-light text-danger border">♥ {{ thread.like_users.count }}</span>
+            </div>
+          </a>
+        {% empty %}
+          <p class="text-muted py-4 text-center mb-0">작성된 쓰레드가 없습니다. 첫 번째 독서 기록을 남겨보세요!</p>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock content %}

@@ -1,0 +1,283 @@
+
+==============================================================================
+SavePlan AI — 외부 API 실호출 검증 리포트
+==============================================================================
+실행 시각        : 2026-11-18 14:43:05 (KST)
+Python          : 3.12.10
+
+환경변수 로딩 상태 (키 원문은 출력하지 않음 — NF3001/NF3002)
+  FSS_API_KEY     : (설정됨)
+  KAKAO_REST_KEY  : (설정됨)
+  DATA_GO_KR_KEY  : (설정됨)
+  ECOS_API_KEY    : (미설정)
+
+==============================================================================
+[API 1] 금융감독원 '금융상품한눈에' — 후보 목록 + 금리 옵션
+==============================================================================
+엔드포인트 : /finlifeapi/{deposit|saving}ProductsSearch.json
+검증 목적  : baseList와 optionList가 '한 응답'에 함께 오는지 (= Tool 1/2 분리 가능 여부)
+
+-- 1-1. 정상 호출 — 적금 (topFinGrpNo=020000 은행) ----------------------------------
+  HTTP            : 200   응답시간(1p): 299ms
+  err_cd/err_msg  : 000 / 정상
+  result 최상위 키 : ['baseList', 'err_cd', 'err_msg', 'max_page_no', 'now_page_no', 'optionList', 'prdt_div', 'total_count']
+  total_count     : 60
+  max_page_no     : 1   (실제 수집 페이지: 1)
+  1페이지 건수     : baseList=60  optionList=181
+  전 페이지 누적   : baseList=60  optionList=181
+
+  ★ [결정적 증빙] baseList·optionList 동시 수신 = True
+     → 별도의 '상세 조회 API'가 존재하지 않음이 확인됨.
+       기존 초안의 Tool 2(get_product_detail)는 외부 API 툴이 아니라
+       세션 캐시를 조회하는 '로컬 서버 API 툴'로 재정의해야 한다. [F3001]
+
+  baseList[0] 실제 키   : ['dcls_end_day', 'dcls_month', 'dcls_strt_day', 'etc_note', 'fin_co_no', 'fin_co_subm_day', 'fin_prdt_cd', 'fin_prdt_nm', 'join_deny', 'join_member', 'join_way', 'kor_co_nm', 'max_limit', 'mtrt_int', 'spcl_cnd']
+  optionList[0] 실제 키 : ['dcls_month', 'fin_co_no', 'fin_prdt_cd', 'intr_rate', 'intr_rate2', 'intr_rate_type', 'intr_rate_type_nm', 'rsrv_type', 'rsrv_type_nm', 'save_trm']
+
+  5대 필수 필드 소속 확인 (설계서 초안의 필드 소속 오류 교정)
+    dcls_month         → baseList
+    join_way           → baseList
+    join_deny          → baseList
+    max_limit          → baseList
+    intr_rate_type     → optionList
+    rsrv_type          → optionList
+    intr_rate          → optionList
+    intr_rate2         → optionList
+    save_trm           → optionList
+
+  빈 값(null/'') 비율 — 실패 코드 설계 근거 [명세서 2.7]
+    baseList.max_limit      :  15/60  ( 25%)
+    baseList.join_way       :   0/60  (  0%)
+    baseList.join_deny      :   0/60  (  0%)
+    baseList.spcl_cnd       :   0/60  (  0%)
+    baseList.mtrt_int       :   0/60  (  0%)
+    optionList.intr_rate    :   0/181 (  0%)
+    optionList.intr_rate2   :   0/181 (  0%)
+    optionList.intr_rate_type :   0/181 (  0%)
+    optionList.rsrv_type    :   0/181 (  0%)
+
+  값 분포
+    dcls_month        : ['202610']
+    join_deny         : ['1', '3']  (1=제한없음 2=서민전용 3=일부제한)
+    intr_rate_type    : ['M', 'S']  (S=단리 M=복리)
+    save_trm          : ['1', '3', '6', '12', '24', '36']
+    rsrv_type         : ['F', 'S']  (S=정액적립식 F=자유적립식)
+    join_way 분포      : {'영업점': 31, '인터넷': 31, '스마트폰': 59, '전화(텔레뱅킹)': 4, '기타': 2}
+      → '영업점'이 없는 상품 수: 29 / 60  [F3004 임의 결합 금지 근거]
+
+  ★ Tool 파이프라인 연결 증빙 [F3007] — baseList 식별자로 optionList 조회
+    기준 상품 : 우리은행 / 우리SUPER주거래적금
+    식별자    : fin_co_no=0010001  fin_prdt_cd=WR0001F
+    매칭 옵션 : 6건
+      save_trm= 12개월  type=S  기본=2.45  최고우대=3.85  rsrv=S
+      save_trm= 24개월  type=S  기본=2.4  최고우대=3.8  rsrv=S
+      save_trm= 36개월  type=S  기본=2.4  최고우대=3.8  rsrv=S
+      save_trm= 12개월  type=S  기본=2.45  최고우대=3.85  rsrv=F
+      save_trm= 24개월  type=S  기본=2.4  최고우대=3.8  rsrv=F
+      save_trm= 36개월  type=S  기본=2.4  최고우대=3.8  rsrv=F
+    max_limit : None   join_way : '영업점,인터넷,스마트폰,전화(텔레뱅킹)'
+    spcl_cnd  : 1.우리은행 입출식 계좌에서 각 항목별 실적 월 수가 계약기간의 1/2이상인 경우 가.급여/연금 이체:연 0.7%p 나.공과금 자동이체 출금: 0.3%p 다.우리카드사 신용/체크카드 결제 10만원 이상: 연 0.3%p 2.상품서비스 마케팅 동의 항목 중 전화(휴대폰) 및 SMS항목을 모두 동의 후 만기까지 유지 : 연 0...
+    → 우대조건은 자연어 텍스트. 충족 여부를 서비스가 판단할 수 없으므로
+      intr_rate2는 계산에 반영하지 않는다. [금리 적용 원칙 / F3008]
+
+-- 1-2. 정상 호출 — 정기예금 (topFinGrpNo=020000 은행) --------------------------------
+  HTTP            : 200   응답시간(1p): 270ms
+  err_cd/err_msg  : 000 / 정상
+  result 최상위 키 : ['baseList', 'err_cd', 'err_msg', 'max_page_no', 'now_page_no', 'optionList', 'prdt_div', 'total_count']
+  total_count     : 40
+  max_page_no     : 1   (실제 수집 페이지: 1)
+  1페이지 건수     : baseList=40  optionList=164
+  전 페이지 누적   : baseList=40  optionList=164
+
+  ★ [결정적 증빙] baseList·optionList 동시 수신 = True
+     → 별도의 '상세 조회 API'가 존재하지 않음이 확인됨.
+       기존 초안의 Tool 2(get_product_detail)는 외부 API 툴이 아니라
+       세션 캐시를 조회하는 '로컬 서버 API 툴'로 재정의해야 한다. [F3001]
+
+  baseList[0] 실제 키   : ['dcls_end_day', 'dcls_month', 'dcls_strt_day', 'etc_note', 'fin_co_no', 'fin_co_subm_day', 'fin_prdt_cd', 'fin_prdt_nm', 'join_deny', 'join_member', 'join_way', 'kor_co_nm', 'max_limit', 'mtrt_int', 'spcl_cnd']
+  optionList[0] 실제 키 : ['dcls_month', 'fin_co_no', 'fin_prdt_cd', 'intr_rate', 'intr_rate2', 'intr_rate_type', 'intr_rate_type_nm', 'save_trm']
+
+  5대 필수 필드 소속 확인 (설계서 초안의 필드 소속 오류 교정)
+    dcls_month         → baseList
+    join_way           → baseList
+    join_deny          → baseList
+    max_limit          → baseList
+    intr_rate_type     → optionList
+    rsrv_type          → 없음
+    intr_rate          → optionList
+    intr_rate2         → optionList
+    save_trm           → optionList
+
+  빈 값(null/'') 비율 — 실패 코드 설계 근거 [명세서 2.7]
+    baseList.max_limit      :  25/40  ( 62%)
+    baseList.join_way       :   0/40  (  0%)
+    baseList.join_deny      :   0/40  (  0%)
+    baseList.spcl_cnd       :   0/40  (  0%)
+    baseList.mtrt_int       :   0/40  (  0%)
+    optionList.intr_rate    :   0/164 (  0%)
+    optionList.intr_rate2   :   0/164 (  0%)
+    optionList.intr_rate_type :   0/164 (  0%)
+    optionList.rsrv_type    : 164/164 (100%)
+
+  값 분포
+    dcls_month        : ['202610']
+    join_deny         : ['1']  (1=제한없음 2=서민전용 3=일부제한)
+    intr_rate_type    : ['M', 'S']  (S=단리 M=복리)
+    save_trm          : ['1', '3', '6', '12', '24', '36']
+    join_way 분포      : {'인터넷': 26, '스마트폰': 39, '전화(텔레뱅킹)': 1, '영업점': 14, '기타': 1}
+      → '영업점'이 없는 상품 수: 26 / 40  [F3004 임의 결합 금지 근거]
+
+  ★ Tool 파이프라인 연결 증빙 [F3007] — baseList 식별자로 optionList 조회
+    기준 상품 : 우리은행 / WON플러스예금
+    식별자    : fin_co_no=0010001  fin_prdt_cd=WR0001B
+    매칭 옵션 : 6건
+      save_trm=  1개월  type=S  기본=2.7  최고우대=2.7  rsrv=None
+      save_trm=  3개월  type=S  기본=3.1  최고우대=3.1  rsrv=None
+      save_trm=  6개월  type=S  기본=3.4  최고우대=3.4  rsrv=None
+      save_trm= 12개월  type=S  기본=3.6  최고우대=3.6  rsrv=None
+      save_trm= 24개월  type=S  기본=3  최고우대=3  rsrv=None
+      save_trm= 36개월  type=S  기본=2.7  최고우대=2.7  rsrv=None
+    max_limit : None   join_way : '인터넷,스마트폰,전화(텔레뱅킹)'
+    spcl_cnd  : 해당사항 없음
+    → 우대조건은 자연어 텍스트. 충족 여부를 서비스가 판단할 수 없으므로
+      intr_rate2는 계산에 반영하지 않는다. [금리 적용 원칙 / F3008]
+
+-- 1-3. 실패 호출 검증 — 잘못된 인증키 / 잘못된 권역코드 [명세서 4.1] -----------------------------
+  [잘못된 인증키] HTTP=200 err_cd='010' err_msg='미등록 인증키' base=0
+  [잘못된 권역코드] HTTP=200 err_cd='101' err_msg='topFinGrpNo의 부적절한 값' base=0
+  [페이지 범위 초과] HTTP=200 err_cd='000' err_msg='정상' base=0
+  → 예외를 밖으로 던지지 않고 ok=false + 실패 코드로 변환해 반환한다. [F3001]
+
+==============================================================================
+[API 2] 카카오 로컬 REST API — 오프라인 영업점 보조 정보 검색
+==============================================================================
+엔드포인트 : https://dapi.kakao.com/v2/local/search/keyword.json
+검증 목적  : category_group_code=BK9(은행) 필터 효과 및 결과 없음 응답 형식
+
+-- 2-1. 정상 호출 — BK9 필터 적용 ('판교 국민은행') ---------------------------------------
+  HTTP=200  응답시간=96ms  meta={'is_end': False, 'pageable_count': 30, 'same_name': {'keyword': '국민은행', 'region': ['경기 성남시 분당구 판교동'], 'selected_region': '경기 성남시 판교'}, 'total_count': 30}
+  documents[0] 키 : ['address_name', 'category_group_code', 'category_group_name', 'category_name', 'distance', 'id', 'phone', 'place_name', 'place_url', 'road_address_name', 'x', 'y']
+    - KB국민은행 판교종합금융센터
+      category : 금융,보험 > 금융서비스 > 은행 > KB국민은행
+      road_addr: 경기 성남시 분당구 판교역로 145
+      phone    : 1588-9999   x=127.1093674754481 y=37.39340337397946
+      url      : http://place.map.kakao.com/288211159
+    - KB국민은행 판교테크노밸리
+      category : 금융,보험 > 금융서비스 > 은행 > KB국민은행
+      road_addr: 경기 성남시 분당구 판교역로 231
+      phone    : 1588-9999   x=127.10865382282216 y=37.4012681465389
+      url      : http://place.map.kakao.com/1209124475
+    - KB국민은행 서판교
+      category : 금융,보험 > 금융서비스 > 은행 > KB국민은행
+      road_addr: 경기 성남시 분당구 운중로 122
+      phone    : 1588-9999   x=127.07663624519671 y=37.391363072343964
+      url      : http://place.map.kakao.com/17803813
+    - KB국민은행 수내역종합금융센터
+      category : 금융,보험 > 금융서비스 > 은행 > KB국민은행
+      road_addr: 경기 성남시 분당구 황새울로200번길 40
+      phone    : 1588-9999   x=127.1144047829029 y=37.377490142916095
+      url      : http://place.map.kakao.com/11317737
+    - KB국민은행 서현동종합금융센터
+      category : 금융,보험 > 금융서비스 > 은행 > KB국민은행
+      road_addr: 경기 성남시 분당구 황새울로312번길 22
+      phone    : 1588-9999   x=127.12233769567332 y=37.38316315855085
+      url      : http://place.map.kakao.com/8201412
+
+-- 2-2. 대조군 — BK9 미적용 시 ATM·대리점 혼입 확인 ---------------------------------------
+  카테고리 분포 : {'KB국민은행': 8, 'ATM': 2}
+  → BK9 필터 없이 호출하면 ATM/보험대리점이 섞인다. 필터는 필수. [F3004]
+
+-- 2-3. 결과 없음 응답 형식 확인 — 실패 코드 NO_RESULT 근거 [명세서 2.7] -----------------------
+  HTTP=200  documents=0  meta={'is_end': True, 'pageable_count': 0, 'same_name': {'keyword': '존재하지않는지역명12345 은행', 'region': [], 'selected_region': ''}, 'total_count': 0}
+  → HTTP 200 + 빈 배열. 예외가 아니므로 Tool이 NO_RESULT로 변환해야 한다.
+
+-- 2-4. 실패 호출 — 잘못된 인증키 [명세서 4.1] -------------------------------------------
+  HTTP=401  body={"errorType":"AccessDeniedError","message":"wrong appKey(INVALID_KEY_FOR_VERIFICATION) format"}
+  → 401을 API_KEY_MISSING/RATE_LIMITED로 매핑하고 재계획하지 않는다. [NF3004]
+
+==============================================================================
+[API 3] 공공데이터포털 특일 정보(공휴일) — 영업점 방문 영업일 판정
+==============================================================================
+엔드포인트 : /B090041/openapi/service/SpcdeInfoService/getRestDeInfo
+검증 목적  : 방문 희망일의 영업일/공휴일 판정 → 제약 판단에 직접 기여 [F3003/F3008]
+
+-- 3-1. 2026년 11월 특일 정보 조회 --------------------------------------------------
+  사용 경로  : https://apis.data.go.kr/B090041/openapi/service/SpcdeInfoService/getRestDeInfo
+  totalCount : 0  수신 0건
+
+-- 3-1. 2026년 12월 특일 정보 조회 --------------------------------------------------
+  사용 경로  : https://apis.data.go.kr/B090041/openapi/service/SpcdeInfoService/getRestDeInfo
+  totalCount : 1  수신 1건
+  item[0] 키 : ['dateKind', 'dateName', 'isHoliday', 'locdate', 'seq']
+    20261225  isHoliday=Y  dateKind=01  기독탄신일
+
+-- 3-2. 영업일 판정 및 대안 날짜 역산 [F3008 / 위원 2 지적] ---------------------------------
+  2026-11-21 (토) → 방문 불가  [주말(토)]
+    대안 평일 2개 : 2026-11-23, 2026-11-24
+  2026-11-22 (일) → 방문 불가  [주말(일)]
+    대안 평일 2개 : 2026-11-23, 2026-11-24
+  2026-12-25 (금) → 방문 불가  [공휴일(기독탄신일)]
+    대안 평일 2개 : 2026-12-28, 2026-12-29
+  → 영업'시간'은 어느 API도 제공하지 않는다. 지어내지 않고 '지점 확인 권고'로 표기. [F3008]
+
+==============================================================================
+[보조/대체] 한국은행 ECOS 오픈API — 기준금리 추이
+==============================================================================
+용도 : 특일 정보 API가 키 활성화 지연 등으로 실패할 경우의 3종 대체 후보
+
+[SKIP] ECOS_API_KEY 미설정.
+
+==============================================================================
+[계산 검증] 실제 공시 금리로 세후 만기수령액 산출 [F3008]
+==============================================================================
+
+-- 5-1. 단위 변환 및 null 방어 -----------------------------------------------------
+  NO_RATE   : {'ok': False, 'code': 'NO_RATE'}
+  FREE_RSRV : {'ok': False, 'code': 'FREE_RSRV'}
+  → max_limit=None 은 제외하지 않고 limit_verified=false 로 통과시킨다. [NO_LIMIT_INFO]
+
+-- 5-2. 4분기 계산식 (월 50만원 / 원금 1,200만원 / 24개월 / 연 3.50%) ----------------------
+  적금 단리   : 원금  12,000,000 / 세전이자  437,500 / 세후이자  370,120 / 세후합계  12,370,120
+  적금 월복리 : 원금  12,000,000 / 세전이자  447,441 / 세후이자  378,530 / 세후합계  12,378,530
+  예금 단리   : 원금  12,000,000 / 세전이자  840,000 / 세후이자  710,640 / 세후합계  12,710,640
+  예금 월복리 : 원금  12,000,000 / 세전이자  868,786 / 세후이자  734,990 / 세후합계  12,734,990
+  ※ 일반과세 15.4%, 10원 단위 절사 근사. 은행별 원단위 처리 차이로 '약'으로 표기한다.
+
+-- 5-3. 역산 — 목표 금액 달성 최소 월 납입액 [F3008 '역산한 기준 제시'] --------------------------
+  목표 12,000,000원 / 24개월 / 연 3.50% 단리 → 최소 월 납입액 약 485,040원
+  목표 20,000,000원 / 12개월 / 연 3.50% 단리 → 최소 월 납입액 약 1,640,358원
+
+-- 5-4. 실제 공시 데이터 적용 (적금 상위 3건) ---------------------------------------------
+  [우리은행] 우리SUPER주거래적금
+    기본 2.4% / 최고우대 3.8% / type=S / rsrv=S / join_deny=1
+    → 세후 만기수령액 약 12,253,800원 (기본금리 기준, 세전이자 300,000)
+  [우리은행] 우리SUPER주거래적금
+    기본 2.4% / 최고우대 3.8% / type=S / rsrv=F / join_deny=1
+    → 계산 제외: FREE_RSRV
+  [한국스탠다드차타드은행] 퍼스트가계적금
+    기본 2.85% / 최고우대 2.85% / type=S / rsrv=F / join_deny=1
+    → 계산 제외: FREE_RSRV
+
+==============================================================================
+검증 결과 요약 — 도메인 선택 조건 ①'외부 API 3종 이상' 판정
+==============================================================================
+  API1_금감원         : 적금=OK(60건) / 정기예금=OK(40건)
+  API2_카카오         : OK
+  API3_특일정보        : OK (공휴일 1건 수집)
+  보조_ECOS          : SKIP (키 미설정)
+
+  서로 다른 출처의 정상 응답 API 수 : 3종
+  [판정] 도메인 선택 조건 ① 충족 — 금융 도메인(SavePlan AI)으로 진행한다.
+
+16시 기획 검증 제출 체크리스트  ([v]=본 실행에서 확인됨, [ ]=미확인)
+  [v] 외부 API 3종 키 발급 및 실호출 응답 수신
+  [v] baseList·optionList 동시 수신 확인 → Tool 2를 로컬 서버 API 툴로 재정의
+  [v] max_page_no 페이징 순회 확인
+  [v] 5대 필수 필드(dcls_month, join_way, join_deny, rsrv_type, intr_rate_type) 소속 확인
+  [v] 빈 값 비율 측정 → 실패 코드(NO_RATE, NO_LIMIT_INFO 등) 설계 반영
+  [v] 정상 호출 / 실패 호출(키 오류·잘못된 입력) 각각 실행 (금감원+카카오)
+  [v] Tool 1 출력 식별자 → Tool 2 입력 연결 확인
+  [v] 결과 없음 응답 형식 확인 (카카오 NO_RESULT)
+  [v] 세후 만기수령액 4분기 계산 및 역산 동작 확인
+
+※ 본 리포트에는 인증키 원문이 포함되지 않았음을 확인한다. (NF3001/NF3002)

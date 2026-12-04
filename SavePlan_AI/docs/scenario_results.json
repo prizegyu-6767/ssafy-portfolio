@@ -1,0 +1,3618 @@
+[
+  {
+    "id": "1",
+    "title": "한 번에 충족",
+    "session_id": "scn-1794986884-a",
+    "request": "2년 안에 1,200만원 모으고 싶어. 월 50만원까지 가능해. 판교에서 금요일 오후 2시에 상담받을래",
+    "expected": "후보 1건 이상, 재계획 0회, 영업일 판정·지점 조회 Tool 호출",
+    "passed": true,
+    "error": null,
+    "elapsed_sec": 4.93,
+    "reply": "💰 목표 1,200만원 | 기간 24개월 | 월 납입 여력 50만원\n📅 기준: 2026년 10월 공시 (실제 창구 적용 금리와 다를 수 있습니다)\nℹ️ 공시 기준월(202610)은 조회월(202611)과 다르며 실제 적용 금리와 다를 수 있습니다.\n\n조건에 맞는 상품 조회 결과 9건 (세후·기본금리 기준, 금액 앞의 '약'은 근사치)\n\n① 한국산업은행 KDB 기업정기적금  ✅ 조건 충족\n   기본금리 3.57% (단리·정액적립식) · 24개월 · 월 500,000원\n   → 원금 12,000,000원 + 세후이자 약 377,520원 = 세후 약 12,377,520원 (기본금리 기준)\n   📝 우대조건 원문: 해당없음\n   🏢 가입방법: 영업점,인터넷 | 한도 미공시, 창구 확인 필요 (월 납입 한도로 해석)\n   📍 한국산업은행 판교지점 · 경기 성남시 분당구 판교역로 152 · 대표번호 031-779-8100 [카카오맵 http://place.map.kakao.com/17706680]\n\n② 한국스탠다드차타드은행 퍼스트가계적금  ✅ 조건 충족\n   기본금리 3% (단리·정액적립식) · 24개월 · 월 500,000원\n   → 원금 12,000,000원 + 세후이자 약 317,250원 = 세후 약 12,317,250원 (기본금리 기준)\n   📝 우대조건 원문: 없음\n   🏢 가입방법: 영업점,인터넷,스마트폰 | 월 납입 한도 10,000,000원 (월 납입 한도로 해석)\n   ℹ️ 이 상품에는 자유적립식 옵션도 있으나 정액 기준 계산에서 제외했습니다\n   📍 SC제일은행 판교역지점 · 경기 성남시 분당구 대왕판교로606번길 58 · 대표번호 031-781-8791 [카카오맵 http://place.map.kakao.com/53039876]\n\n③ 수협은행 Sh해양플라스틱Zero!적금 (정액적립식)  ✅ 조건 충족\n   기본금리 3% (단리·정액적립식) · 24개월 · 월 500,000원\n   → 원금 12,000,000원 + 세후이자 약 317,250원 = 세후 약 12,317,250원 (기본금리 기준)\n   ⚠️ 최고 우대금리 3.6%는 우대조건을 모두 충족할 때만 적용됩니다. 충족 여부를 확인할 수 없어 기본금리로 계산했습니다.\n      (모두 충족 시 최대 약 12,380,700원)\n   📝 우대조건 원문: * 최대우대금리:0.6%\n1. 해양플라스틱감축서약 : 0.1% (신규시) \n2. 해양환경 퀴즈 미션 : 0.2% (만기시) \n3. 입출금통장 최초신규 : 0.3% (만기시)\n4. 자동이체 출금실적 : 0.3% (만기시)\n - 수협신용카드 / 당행 펀드 / 수협체크카드\n   🏢 가입방법: 영업점,인터넷,스마트폰 | 월 납입 한도 1,000,000원 (월 납입 한도로 해석)\n   📍 Sh수협은행 판교역지점 · 경기 성남시 분당구 판교역로 184 · 대표번호 031-8017-8694 [카카오맵 http://place.map.kakao.com/1846818650]\n\n제외한 상품: 가입 자격·경로 29건, 자유적립식 15건\n  ❌ 우리은행 WON적금 → 영업점 방문 가입이 불가한 상품입니다 (가입방법: 스마트폰,전화(텔레뱅킹)). 지점 방문 일정과 묶지 않았습니다.\n  ❌ 부산은행 저탄소 실천 적금 → 자유적립식 옵션은 정액 기준으로 계산하지 않았습니다.\n  ❌ 부산은행 BNK내맘대로 적금 → 자유적립식 옵션은 정액 기준으로 계산하지 않았습니다.\n  ❌ 부산은행 부산이라 좋다 Big적금 → 영업점 방문 가입이 불가한 상품입니다 (가입방법: 스마트폰). 지점 방문 일정과 묶지 않았습니다.\n  ❌ 제주은행 jbank 저금통적금 → 영업점 방문 가입이 불가한 상품입니다 (가입방법: 인터넷,스마트폰). 지점 방문 일정과 묶지 않았습니다.\n\n🗓 방문 희망: 2026-11-20 14:00 — 영업일입니다 (영업시간은 지점에 확인하세요)\n\n🔍 판단 근거: search_saving_products(60건) → get_product_detail(캐시) → check_business_day(2026-11-20) → search_bank_branches(판교)\n\n---\n※ 본 안내는 금융감독원 금융상품통합비교공시 자료(202610 공시)를 조회한 결과이며, 금융·투자·재무 전문가의 조언을 대신하지 않습니다. 실제 적용 금리·한도·가입 조건 및 영업시간은 해당 금융회사에서 반드시 확인하십시오.",
+    "intent": "plan",
+    "conditions": {
+      "goal_amount": 12000000,
+      "save_trm": 24,
+      "monthly_capacity": 500000,
+      "region": "판교",
+      "plan_date": "2026-11-20",
+      "start_time": "14:00",
+      "wants_visit": true,
+      "product_type": "saving"
+    },
+    "tools": [
+      "search_saving_products",
+      "check_business_day",
+      "get_product_detail",
+      "search_bank_branches",
+      "search_bank_branches",
+      "search_bank_branches"
+    ],
+    "replan_count": 0,
+    "replan_trace": [],
+    "tool_failures": [],
+    "events": [
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 1,
+        "ts": "2026-11-18T07:28:04.248409+00:00",
+        "type": "NODE_ENTER",
+        "node": "analyze",
+        "payload": {
+          "node": "analyze",
+          "state_summary": {
+            "intent": null,
+            "conditions": null,
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 2,
+        "ts": "2026-11-18T07:28:06.647082+00:00",
+        "type": "LLM_DECISION",
+        "node": "analyze",
+        "payload": {
+          "decision": "plan",
+          "reason": ""
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 3,
+        "ts": "2026-11-18T07:28:06.654000+00:00",
+        "type": "NODE_EXIT",
+        "node": "analyze",
+        "payload": {
+          "node": "analyze",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "판교",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 2405
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 4,
+        "ts": "2026-11-18T07:28:06.661930+00:00",
+        "type": "NODE_ENTER",
+        "node": "clarify",
+        "payload": {
+          "node": "clarify",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "판교",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 5,
+        "ts": "2026-11-18T07:28:06.671220+00:00",
+        "type": "NODE_EXIT",
+        "node": "clarify",
+        "payload": {
+          "node": "clarify",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "판교",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 6,
+        "ts": "2026-11-18T07:28:06.679731+00:00",
+        "type": "NODE_ENTER",
+        "node": "plan",
+        "payload": {
+          "node": "plan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "판교",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 7,
+        "ts": "2026-11-18T07:28:06.685737+00:00",
+        "type": "NODE_EXIT",
+        "node": "plan",
+        "payload": {
+          "node": "plan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "판교",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 8,
+        "ts": "2026-11-18T07:28:06.690736+00:00",
+        "type": "NODE_ENTER",
+        "node": "execute",
+        "payload": {
+          "node": "execute",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "판교",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 9,
+        "ts": "2026-11-18T07:28:06.694740+00:00",
+        "type": "TOOL_CALL",
+        "node": "execute",
+        "payload": {
+          "tool": "search_saving_products",
+          "args": {
+            "product_type": "saving"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 10,
+        "ts": "2026-11-18T07:28:07.619450+00:00",
+        "type": "TOOL_RESULT",
+        "node": "execute",
+        "payload": {
+          "tool": "search_saving_products",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": false
+        },
+        "elapsed_ms": 920
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 11,
+        "ts": "2026-11-18T07:28:07.640911+00:00",
+        "type": "TOOL_CALL",
+        "node": "execute",
+        "payload": {
+          "tool": "check_business_day",
+          "args": {
+            "plan_date": "2026-11-20"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 12,
+        "ts": "2026-11-18T07:28:08.254329+00:00",
+        "type": "TOOL_RESULT",
+        "node": "execute",
+        "payload": {
+          "tool": "check_business_day",
+          "ok": true,
+          "error_code": null,
+          "result_count": null,
+          "cached": false
+        },
+        "elapsed_ms": 609
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 13,
+        "ts": "2026-11-18T07:28:08.254329+00:00",
+        "type": "NODE_EXIT",
+        "node": "execute",
+        "payload": {
+          "node": "execute",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "판교",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 1559
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 14,
+        "ts": "2026-11-18T07:28:08.254329+00:00",
+        "type": "NODE_ENTER",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "판교",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 15,
+        "ts": "2026-11-18T07:28:08.267832+00:00",
+        "type": "TOOL_CALL",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "args": {
+            "products": 60,
+            "terms": [
+              24
+            ]
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 16,
+        "ts": "2026-11-18T07:28:08.275164+00:00",
+        "type": "TOOL_RESULT",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 17,
+        "ts": "2026-11-18T07:28:08.279230+00:00",
+        "type": "NODE_EXIT",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "판교",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 9,
+            "excluded": 44,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 11
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 18,
+        "ts": "2026-11-18T07:28:08.288419+00:00",
+        "type": "NODE_ENTER",
+        "node": "respond",
+        "payload": {
+          "node": "respond",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "판교",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 9,
+            "excluded": 44,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 19,
+        "ts": "2026-11-18T07:28:08.293413+00:00",
+        "type": "TOOL_CALL",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "args": {
+            "region": "판교",
+            "bank_name": "한국산업은행"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 20,
+        "ts": "2026-11-18T07:28:08.518890+00:00",
+        "type": "TOOL_RESULT",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "ok": true,
+          "error_code": null,
+          "result_count": 2,
+          "cached": false
+        },
+        "elapsed_ms": 221
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 21,
+        "ts": "2026-11-18T07:28:08.518890+00:00",
+        "type": "TOOL_CALL",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "args": {
+            "region": "판교",
+            "bank_name": "한국스탠다드차타드은행"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 22,
+        "ts": "2026-11-18T07:28:08.929523+00:00",
+        "type": "TOOL_RESULT",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "ok": true,
+          "error_code": null,
+          "result_count": 3,
+          "cached": false
+        },
+        "elapsed_ms": 410
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 23,
+        "ts": "2026-11-18T07:28:08.935344+00:00",
+        "type": "TOOL_CALL",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "args": {
+            "region": "판교",
+            "bank_name": "수협은행"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 24,
+        "ts": "2026-11-18T07:28:09.153214+00:00",
+        "type": "TOOL_RESULT",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "ok": true,
+          "error_code": null,
+          "result_count": 2,
+          "cached": false
+        },
+        "elapsed_ms": 212
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 25,
+        "ts": "2026-11-18T07:28:09.158374+00:00",
+        "type": "NODE_EXIT",
+        "node": "respond",
+        "payload": {
+          "node": "respond",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "판교",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 9,
+            "excluded": 44,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 864
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "재계획 발생",
+    "session_id": "scn-1794986884-b",
+    "request": "1년에 2,000만원 모으고 싶은데 월 50만원만 낼 수 있어",
+    "expected": "후보 0건 → 재계획 → 필요 월 납입액 역산 제시, 금감원 재호출 없음",
+    "passed": true,
+    "error": null,
+    "elapsed_sec": 1.01,
+    "reply": "💰 목표 2,000만원 | 기간 12개월 | 월 납입 여력 50만원\n📅 기준: 2026년 10월 공시 (실제 창구 적용 금리와 다를 수 있습니다)\nℹ️ 공시 기준월(202610)은 조회월(202611)과 다르며 실제 적용 금리와 다를 수 있습니다.\n\n요청하신 조건 그대로는 목표를 달성하는 상품이 없습니다.\n→ 월 50만원 × 12개월 = 원금 600만원이라, 이자를 더해도 목표 2,000만원에 미치지 못합니다.\n🔄 1차 재계획: 기간 확장 (12개월보다 긴 옵션, 캐시 사용·외부 호출 0회)\n🔄 2차 재계획: 목표·기간을 지키는 데 필요한 월 납입액 역산 (캐시 사용)\n🔄 3차 재계획: 현재 월 납입 여력으로 달성 가능한 금액 역산 (캐시 사용)\n\n📌 이렇게 조정하면 가능합니다 (세후·기본금리 기준 역산)\n[조정안 1] 기간은 그대로 두고 월 납입액을 늘리는 경우: 월 약 1,638,806원부터 가능\n\n① 한국산업은행 KDB 기업정기적금  🔧 조정안\n   기본금리 3.71% (단리·정액적립식) · 12개월 · 월 1,638,806원\n   → 원금 19,665,672원 + 세후이자 약 334,330원 = 세후 약 20,000,002원 (기본금리 기준)\n   ※ 목표 달성에 필요한 월 납입액입니다 (월 납입 여력과 비교해 조정이 필요한지 확인해 주세요)\n   📝 우대조건 원문: 해당없음\n   🏢 가입방법: 영업점,인터넷 | 한도 미공시, 창구 확인 필요 (월 납입 한도로 해석)\n\n② 전북은행 JB 다이렉트적금(정액적립식)  🔧 조정안\n   기본금리 3.6% (단리·정액적립식) · 12개월 · 월 1,639,619원\n   → 원금 19,675,428원 + 세후이자 약 324,580원 = 세후 약 20,000,008원 (기본금리 기준)\n   ※ 목표 달성에 필요한 월 납입액입니다 (월 납입 여력과 비교해 조정이 필요한지 확인해 주세요)\n   ⚠️ 최고 우대금리 3.7%는 우대조건을 모두 충족할 때만 적용됩니다. 충족 여부를 확인할 수 없어 기본금리로 계산했습니다.\n      (모두 충족 시 최대 약 20,009,028원)\n   📝 우대조건 원문: 추가우대금리 :\n당행 계좌간 자동이체를 통해 6회이상 입금한 경우 \n연 0.1% 금리우대\n   🏢 가입방법: 인터넷,스마트폰 | 월 납입 한도 5,000,000원 (월 납입 한도로 해석)\n\n③ 우리은행 WON적금  🔧 조정안\n   기본금리 3.2% (단리·정액적립식) · 12개월 · 월 1,642,580원\n   → 원금 19,710,960원 + 세후이자 약 289,040원 = 세후 약 20,000,000원 (기본금리 기준)\n   ※ 목표 달성에 필요한 월 납입액입니다 (월 납입 여력과 비교해 조정이 필요한지 확인해 주세요)\n   ⚠️ 최고 우대금리 3.4%는 우대조건을 모두 충족할 때만 적용됩니다. 충족 여부를 확인할 수 없어 기본금리로 계산했습니다.\n      (모두 충족 시 최대 약 20,018,060원)\n   📝 우대조건 원문: 1. 아래 각 항(가, 나)의 조건을 충족하는 경우 합산 최대 연 0.2%p 우대\n가. 이 적금을 우리꿈통장, WON통장에 연결하여 가입하는 경우 : 0.1%p\n나. 우리 오픈뱅킹 서비스에 타행계좌가 등록되어 있는 경우 : 연 0.1%p\n   🏢 가입방법: 스마트폰,전화(텔레뱅킹) | 한도 미공시, 창구 확인 필요 (월 납입 한도로 해석)\n   ℹ️ 이 상품에는 자유적립식 옵션도 있으나 정액 기준 계산에서 제외했습니다\n\n[조정안 2] 기간을 36개월로 늘리는 경우: 월 500,000원씩이면 세후 약 18,845,150원 → 목표에 약 1,154,850원 부족\n[조정안 3] 목표를 낮추는 경우: 지금 여력(월 500,000원)으로 12개월이면 세후 약 6,102,000원까지 모을 수 있습니다 (한국산업은행 KDB 기업정기적금 기본금리 3.71% 기준)\n\n재계획 상한(3회)까지 조정해 보았습니다. 목표 금액 / 기간 / 월 납입액 중 어느 것을 조정할 수 있는지 알려주세요. 조정안 카드는 바로 저장할 수도 있습니다.\n\n제외한 상품: 목표 금액 부족 11건, 자유적립식 22건\n  ❌ 우리은행 우리SUPER주거래적금 → 세후 약 12,253,800원으로 목표 20,000,000원에 부족합니다.\n  ❌ 한국스탠다드차타드은행 퍼스트가계적금 → 세후 약 18,716,030원으로 목표 20,000,000원에 부족합니다.\n  ❌ 부산은행 저탄소 실천 적금 → 자유적립식 옵션은 정액 기준으로 계산하지 않았습니다.\n  ❌ 부산은행 BNK내맘대로 적금 → 자유적립식 옵션은 정액 기준으로 계산하지 않았습니다.\n  ❌ 광주은행 해피라이프_여행스케치적금V → 세후 약 18,563,430원으로 목표 20,000,000원에 부족합니다.\n\n🔍 판단 근거: search_saving_products(60건) → get_product_detail(캐시)\n\n---\n※ 본 안내는 금융감독원 금융상품통합비교공시 자료(202610 공시)를 조회한 결과이며, 금융·투자·재무 전문가의 조언을 대신하지 않습니다. 실제 적용 금리·한도·가입 조건 및 영업시간은 해당 금융회사에서 반드시 확인하십시오.",
+    "intent": "plan",
+    "conditions": {
+      "goal_amount": 20000000,
+      "save_trm": 12,
+      "monthly_capacity": 500000,
+      "product_type": "saving",
+      "wants_visit": false
+    },
+    "tools": [
+      "search_saving_products",
+      "get_product_detail",
+      "get_product_detail",
+      "get_product_detail",
+      "get_product_detail",
+      "get_product_detail"
+    ],
+    "replan_count": 3,
+    "replan_trace": [
+      "1차 재계획: 기간 확장 (12개월보다 긴 옵션, 캐시 사용·외부 호출 0회)",
+      "2차 재계획: 목표·기간을 지키는 데 필요한 월 납입액 역산 (캐시 사용)",
+      "3차 재계획: 현재 월 납입 여력으로 달성 가능한 금액 역산 (캐시 사용)"
+    ],
+    "tool_failures": [],
+    "events": [
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 1,
+        "ts": "2026-11-18T07:28:09.161524+00:00",
+        "type": "NODE_ENTER",
+        "node": "analyze",
+        "payload": {
+          "node": "analyze",
+          "state_summary": {
+            "intent": null,
+            "conditions": null,
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 2,
+        "ts": "2026-11-18T07:28:10.004734+00:00",
+        "type": "LLM_DECISION",
+        "node": "analyze",
+        "payload": {
+          "decision": "plan",
+          "reason": ""
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 3,
+        "ts": "2026-11-18T07:28:10.009675+00:00",
+        "type": "NODE_EXIT",
+        "node": "analyze",
+        "payload": {
+          "node": "analyze",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 841
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 4,
+        "ts": "2026-11-18T07:28:10.014077+00:00",
+        "type": "NODE_ENTER",
+        "node": "clarify",
+        "payload": {
+          "node": "clarify",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 5,
+        "ts": "2026-11-18T07:28:10.018076+00:00",
+        "type": "NODE_EXIT",
+        "node": "clarify",
+        "payload": {
+          "node": "clarify",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 6,
+        "ts": "2026-11-18T07:28:10.022651+00:00",
+        "type": "NODE_ENTER",
+        "node": "plan",
+        "payload": {
+          "node": "plan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 7,
+        "ts": "2026-11-18T07:28:10.027563+00:00",
+        "type": "NODE_EXIT",
+        "node": "plan",
+        "payload": {
+          "node": "plan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 8,
+        "ts": "2026-11-18T07:28:10.031187+00:00",
+        "type": "NODE_ENTER",
+        "node": "execute",
+        "payload": {
+          "node": "execute",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 9,
+        "ts": "2026-11-18T07:28:10.035187+00:00",
+        "type": "TOOL_CALL",
+        "node": "execute",
+        "payload": {
+          "tool": "search_saving_products",
+          "args": {
+            "product_type": "saving"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 10,
+        "ts": "2026-11-18T07:28:10.038188+00:00",
+        "type": "TOOL_RESULT",
+        "node": "execute",
+        "payload": {
+          "tool": "search_saving_products",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 11,
+        "ts": "2026-11-18T07:28:10.038188+00:00",
+        "type": "NODE_EXIT",
+        "node": "execute",
+        "payload": {
+          "node": "execute",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 3
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 12,
+        "ts": "2026-11-18T07:28:10.038188+00:00",
+        "type": "NODE_ENTER",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 13,
+        "ts": "2026-11-18T07:28:10.052621+00:00",
+        "type": "TOOL_CALL",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "args": {
+            "products": 60,
+            "terms": [
+              12
+            ]
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 14,
+        "ts": "2026-11-18T07:28:10.054750+00:00",
+        "type": "TOOL_RESULT",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 15,
+        "ts": "2026-11-18T07:28:10.054750+00:00",
+        "type": "NODE_EXIT",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 2
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 16,
+        "ts": "2026-11-18T07:28:10.054750+00:00",
+        "type": "NODE_ENTER",
+        "node": "replan",
+        "payload": {
+          "node": "replan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 17,
+        "ts": "2026-11-18T07:28:10.068359+00:00",
+        "type": "REPLAN",
+        "node": "replan",
+        "payload": {
+          "attempt": 1,
+          "strategy": "extend_term",
+          "trigger_code": "NO_RESULT"
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 18,
+        "ts": "2026-11-18T07:28:10.070393+00:00",
+        "type": "NODE_EXIT",
+        "node": "replan",
+        "payload": {
+          "node": "replan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 1
+          }
+        },
+        "elapsed_ms": 2
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 19,
+        "ts": "2026-11-18T07:28:10.074849+00:00",
+        "type": "NODE_ENTER",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 1
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 20,
+        "ts": "2026-11-18T07:28:10.074849+00:00",
+        "type": "TOOL_CALL",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "args": {
+            "products": 60,
+            "terms": [
+              24,
+              36
+            ]
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 21,
+        "ts": "2026-11-18T07:28:10.086056+00:00",
+        "type": "TOOL_RESULT",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 3
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 22,
+        "ts": "2026-11-18T07:28:10.086673+00:00",
+        "type": "NODE_EXIT",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 33,
+            "replan_count": 1
+          }
+        },
+        "elapsed_ms": 11
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 23,
+        "ts": "2026-11-18T07:28:10.086673+00:00",
+        "type": "NODE_ENTER",
+        "node": "replan",
+        "payload": {
+          "node": "replan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 33,
+            "replan_count": 1
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 24,
+        "ts": "2026-11-18T07:28:10.086673+00:00",
+        "type": "TOOL_CALL",
+        "node": "replan",
+        "payload": {
+          "tool": "get_product_detail",
+          "args": {
+            "products": 60,
+            "terms": [
+              12
+            ]
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 25,
+        "ts": "2026-11-18T07:28:10.102735+00:00",
+        "type": "TOOL_RESULT",
+        "node": "replan",
+        "payload": {
+          "tool": "get_product_detail",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 26,
+        "ts": "2026-11-18T07:28:10.102735+00:00",
+        "type": "REPLAN",
+        "node": "replan",
+        "payload": {
+          "attempt": 2,
+          "strategy": "required_monthly",
+          "trigger_code": "NO_RESULT"
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 27,
+        "ts": "2026-11-18T07:28:10.102735+00:00",
+        "type": "NODE_EXIT",
+        "node": "replan",
+        "payload": {
+          "node": "replan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 33,
+            "replan_count": 2
+          }
+        },
+        "elapsed_ms": 16
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 28,
+        "ts": "2026-11-18T07:28:10.102735+00:00",
+        "type": "NODE_ENTER",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 33,
+            "replan_count": 2
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 29,
+        "ts": "2026-11-18T07:28:10.120391+00:00",
+        "type": "TOOL_CALL",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "args": {
+            "products": 60,
+            "terms": [
+              24,
+              36
+            ]
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 30,
+        "ts": "2026-11-18T07:28:10.120391+00:00",
+        "type": "TOOL_RESULT",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 31,
+        "ts": "2026-11-18T07:28:10.126450+00:00",
+        "type": "NODE_EXIT",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 33,
+            "replan_count": 2
+          }
+        },
+        "elapsed_ms": 6
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 32,
+        "ts": "2026-11-18T07:28:10.126450+00:00",
+        "type": "NODE_ENTER",
+        "node": "replan",
+        "payload": {
+          "node": "replan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 33,
+            "replan_count": 2
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 33,
+        "ts": "2026-11-18T07:28:10.136021+00:00",
+        "type": "REPLAN",
+        "node": "replan",
+        "payload": {
+          "attempt": 3,
+          "strategy": "achievable_goal",
+          "trigger_code": "NO_RESULT"
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 34,
+        "ts": "2026-11-18T07:28:10.136021+00:00",
+        "type": "NODE_EXIT",
+        "node": "replan",
+        "payload": {
+          "node": "replan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 33,
+            "replan_count": 3
+          }
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 35,
+        "ts": "2026-11-18T07:28:10.136021+00:00",
+        "type": "NODE_ENTER",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 33,
+            "replan_count": 3
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 36,
+        "ts": "2026-11-18T07:28:10.136021+00:00",
+        "type": "TOOL_CALL",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "args": {
+            "products": 60,
+            "terms": [
+              24,
+              36
+            ]
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 37,
+        "ts": "2026-11-18T07:28:10.153687+00:00",
+        "type": "TOOL_RESULT",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 38,
+        "ts": "2026-11-18T07:28:10.154988+00:00",
+        "type": "NODE_EXIT",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 33,
+            "replan_count": 3
+          }
+        },
+        "elapsed_ms": 18
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 39,
+        "ts": "2026-11-18T07:28:10.154988+00:00",
+        "type": "NODE_ENTER",
+        "node": "respond",
+        "payload": {
+          "node": "respond",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 33,
+            "replan_count": 3
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-b",
+        "seq": 40,
+        "ts": "2026-11-18T07:28:10.154988+00:00",
+        "type": "NODE_EXIT",
+        "node": "respond",
+        "payload": {
+          "node": "respond",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 20000000,
+              "save_trm": 12,
+              "monthly_capacity": 500000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 33,
+            "replan_count": 3
+          }
+        },
+        "elapsed_ms": 0
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "재계획 상한 도달",
+    "session_id": "scn-1794986884-c",
+    "request": "6개월에 5,000만원, 월 30만원으로 꼭 해야 해",
+    "expected": "재계획 3회 소진 후 중단, 사유와 조건 조정 되묻기",
+    "passed": true,
+    "error": null,
+    "elapsed_sec": 1.04,
+    "reply": "💰 목표 5,000만원 | 기간 6개월 | 월 납입 여력 30만원\n📅 기준: 2026년 10월 공시 (실제 창구 적용 금리와 다를 수 있습니다)\nℹ️ 공시 기준월(202610)은 조회월(202611)과 다르며 실제 적용 금리와 다를 수 있습니다.\n\n요청하신 조건 그대로는 목표를 달성하는 상품이 없습니다.\n→ 월 30만원 × 6개월 = 원금 180만원이라, 이자를 더해도 목표 5,000만원에 미치지 못합니다.\n🔄 1차 재계획: 기간 확장 (6개월보다 긴 옵션, 캐시 사용·외부 호출 0회)\n🔄 2차 재계획: 목표·기간을 지키는 데 필요한 월 납입액 역산 (캐시 사용)\n🔄 3차 재계획: 현재 월 납입 여력으로 달성 가능한 금액 역산 (캐시 사용)\n\n📌 이렇게 조정하면 가능합니다 (세후·기본금리 기준 역산)\n[조정안 1] 기간은 그대로 두고 월 납입액을 늘리는 경우: 월 약 8,268,860원부터 가능\n\n① 한국산업은행 KDB 기업정기적금  🔧 조정안\n   기본금리 3.16% (단리·정액적립식) · 6개월 · 월 8,268,860원\n   → 원금 49,613,160원 + 세후이자 약 386,840원 = 세후 약 50,000,000원 (기본금리 기준)\n   ※ 목표 달성에 필요한 월 납입액입니다 (월 납입 여력과 비교해 조정이 필요한지 확인해 주세요)\n   📝 우대조건 원문: 해당없음\n   🏢 가입방법: 영업점,인터넷 | 한도 미공시, 창구 확인 필요 (월 납입 한도로 해석)\n\n② 한국스탠다드차타드은행 퍼스트가계적금  🔧 조정안\n   기본금리 2.65% (단리·정액적립식) · 6개월 · 월 8,279,199원\n   → 원금 49,675,194원 + 세후이자 약 324,810원 = 세후 약 50,000,004원 (기본금리 기준)\n   ※ 목표 달성에 필요한 월 납입액입니다 (월 납입 여력과 비교해 조정이 필요한지 확인해 주세요)\n   📝 우대조건 원문: 없음\n   🏢 가입방법: 영업점,인터넷,스마트폰 | 월 납입 한도 10,000,000원 (월 납입 한도로 해석)\n   ℹ️ 이 상품에는 자유적립식 옵션도 있으나 정액 기준 계산에서 제외했습니다\n\n③ 국민은행 KB내맘대로적금  🔧 조정안\n   기본금리 2.3% (단리·정액적립식) · 6개월 · 월 8,286,307원\n   → 원금 49,717,842원 + 세후이자 약 282,160원 = 세후 약 50,000,002원 (기본금리 기준)\n   ※ 목표 달성에 필요한 월 납입액입니다 (월 납입 여력과 비교해 조정이 필요한지 확인해 주세요)\n   ⚠️ 최고 우대금리 2.9%는 우대조건을 모두 충족할 때만 적용됩니다. 충족 여부를 확인할 수 없어 기본금리로 계산했습니다.\n      (모두 충족 시 최대 약 50,073,602원)\n   📝 우대조건 원문: 신규 시 다음의 9가지 우대이율 항목 중 6가지를 자유롭게 선택하고, 아래 우대이율 적용조건 충족 시 항목 당 각 연0.1%p의 우대이율 적용\n(최고 연0.6%p)\n - 우대이율 항목 : 급여이체, 카드결제계좌, 자동이체 저축, 아파트관리비 이체, KB스타뱅킹 이체, 장기거래, 첫 거래, 주택청약종합저축, 소중한 날\n   🏢 가입방법: 인터넷,스마트폰 | 한도 미공시, 창구 확인 필요 (월 납입 한도로 해석)\n\n[조정안 2] 기간을 36개월로 늘리는 경우: 월 300,000원씩이면 세후 약 11,307,090원 → 목표에 약 38,692,910원 부족\n[조정안 3] 목표를 낮추는 경우: 지금 여력(월 300,000원)으로 6개월이면 세후 약 1,814,030원까지 모을 수 있습니다 (한국산업은행 KDB 기업정기적금 기본금리 3.16% 기준)\n\n재계획 상한(3회)까지 조정해 보았습니다. 목표 금액 / 기간 / 월 납입액 중 어느 것을 조정할 수 있는지 알려주세요. 조정안 카드는 바로 저장할 수도 있습니다.\n\n제외한 상품: 목표 금액 부족 18건, 자유적립식 33건\n  ❌ 우리은행 우리SUPER주거래적금 → 세후 약 3,640,410원으로 목표 50,000,000원에 부족합니다.\n  ❌ 우리은행 WON적금 → 세후 약 3,652,790원으로 목표 50,000,000원에 부족합니다.\n  ❌ 한국스탠다드차타드은행 퍼스트가계적금 → 세후 약 11,229,610원으로 목표 50,000,000원에 부족합니다.\n  ❌ 부산은행 저탄소 실천 적금 → 자유적립식 옵션은 정액 기준으로 계산하지 않았습니다.\n  ❌ 부산은행 BNK내맘대로 적금 → 자유적립식 옵션은 정액 기준으로 계산하지 않았습니다.\n\n🔍 판단 근거: search_saving_products(60건) → get_product_detail(캐시)\n\n---\n※ 본 안내는 금융감독원 금융상품통합비교공시 자료(202610 공시)를 조회한 결과이며, 금융·투자·재무 전문가의 조언을 대신하지 않습니다. 실제 적용 금리·한도·가입 조건 및 영업시간은 해당 금융회사에서 반드시 확인하십시오.",
+    "intent": "plan",
+    "conditions": {
+      "goal_amount": 50000000,
+      "save_trm": 6,
+      "monthly_capacity": 300000,
+      "product_type": "saving",
+      "wants_visit": false
+    },
+    "tools": [
+      "search_saving_products",
+      "get_product_detail",
+      "get_product_detail",
+      "get_product_detail",
+      "get_product_detail",
+      "get_product_detail"
+    ],
+    "replan_count": 3,
+    "replan_trace": [
+      "1차 재계획: 기간 확장 (6개월보다 긴 옵션, 캐시 사용·외부 호출 0회)",
+      "2차 재계획: 목표·기간을 지키는 데 필요한 월 납입액 역산 (캐시 사용)",
+      "3차 재계획: 현재 월 납입 여력으로 달성 가능한 금액 역산 (캐시 사용)"
+    ],
+    "tool_failures": [],
+    "events": [
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 1,
+        "ts": "2026-11-18T07:28:10.169370+00:00",
+        "type": "NODE_ENTER",
+        "node": "analyze",
+        "payload": {
+          "node": "analyze",
+          "state_summary": {
+            "intent": null,
+            "conditions": null,
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 2,
+        "ts": "2026-11-18T07:28:11.026405+00:00",
+        "type": "LLM_DECISION",
+        "node": "analyze",
+        "payload": {
+          "decision": "plan",
+          "reason": ""
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 3,
+        "ts": "2026-11-18T07:28:11.037892+00:00",
+        "type": "NODE_EXIT",
+        "node": "analyze",
+        "payload": {
+          "node": "analyze",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 868
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 4,
+        "ts": "2026-11-18T07:28:11.043986+00:00",
+        "type": "NODE_ENTER",
+        "node": "clarify",
+        "payload": {
+          "node": "clarify",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 5,
+        "ts": "2026-11-18T07:28:11.049993+00:00",
+        "type": "NODE_EXIT",
+        "node": "clarify",
+        "payload": {
+          "node": "clarify",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 6,
+        "ts": "2026-11-18T07:28:11.054070+00:00",
+        "type": "NODE_ENTER",
+        "node": "plan",
+        "payload": {
+          "node": "plan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 7,
+        "ts": "2026-11-18T07:28:11.055574+00:00",
+        "type": "NODE_EXIT",
+        "node": "plan",
+        "payload": {
+          "node": "plan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 8,
+        "ts": "2026-11-18T07:28:11.055574+00:00",
+        "type": "NODE_ENTER",
+        "node": "execute",
+        "payload": {
+          "node": "execute",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 9,
+        "ts": "2026-11-18T07:28:11.055574+00:00",
+        "type": "TOOL_CALL",
+        "node": "execute",
+        "payload": {
+          "tool": "search_saving_products",
+          "args": {
+            "product_type": "saving"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 10,
+        "ts": "2026-11-18T07:28:11.070105+00:00",
+        "type": "TOOL_RESULT",
+        "node": "execute",
+        "payload": {
+          "tool": "search_saving_products",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 11,
+        "ts": "2026-11-18T07:28:11.073735+00:00",
+        "type": "NODE_EXIT",
+        "node": "execute",
+        "payload": {
+          "node": "execute",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 18
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 12,
+        "ts": "2026-11-18T07:28:11.079743+00:00",
+        "type": "NODE_ENTER",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 13,
+        "ts": "2026-11-18T07:28:11.079743+00:00",
+        "type": "TOOL_CALL",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "args": {
+            "products": 60,
+            "terms": [
+              6
+            ]
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 14,
+        "ts": "2026-11-18T07:28:11.086839+00:00",
+        "type": "TOOL_RESULT",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 15,
+        "ts": "2026-11-18T07:28:11.086839+00:00",
+        "type": "NODE_EXIT",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 30,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 7
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 16,
+        "ts": "2026-11-18T07:28:11.086839+00:00",
+        "type": "NODE_ENTER",
+        "node": "replan",
+        "payload": {
+          "node": "replan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 30,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 17,
+        "ts": "2026-11-18T07:28:11.105705+00:00",
+        "type": "REPLAN",
+        "node": "replan",
+        "payload": {
+          "attempt": 1,
+          "strategy": "extend_term",
+          "trigger_code": "NO_RESULT"
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 18,
+        "ts": "2026-11-18T07:28:11.105705+00:00",
+        "type": "NODE_EXIT",
+        "node": "replan",
+        "payload": {
+          "node": "replan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 30,
+            "replan_count": 1
+          }
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 19,
+        "ts": "2026-11-18T07:28:11.105705+00:00",
+        "type": "NODE_ENTER",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 30,
+            "replan_count": 1
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 20,
+        "ts": "2026-11-18T07:28:11.122909+00:00",
+        "type": "TOOL_CALL",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "args": {
+            "products": 60,
+            "terms": [
+              12,
+              24,
+              36
+            ]
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 21,
+        "ts": "2026-11-18T07:28:11.122909+00:00",
+        "type": "TOOL_RESULT",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 22,
+        "ts": "2026-11-18T07:28:11.131435+00:00",
+        "type": "NODE_EXIT",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 1
+          }
+        },
+        "elapsed_ms": 8
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 23,
+        "ts": "2026-11-18T07:28:11.136845+00:00",
+        "type": "NODE_ENTER",
+        "node": "replan",
+        "payload": {
+          "node": "replan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 1
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 24,
+        "ts": "2026-11-18T07:28:11.136845+00:00",
+        "type": "TOOL_CALL",
+        "node": "replan",
+        "payload": {
+          "tool": "get_product_detail",
+          "args": {
+            "products": 60,
+            "terms": [
+              6
+            ]
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 25,
+        "ts": "2026-11-18T07:28:11.136845+00:00",
+        "type": "TOOL_RESULT",
+        "node": "replan",
+        "payload": {
+          "tool": "get_product_detail",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 26,
+        "ts": "2026-11-18T07:28:11.136845+00:00",
+        "type": "REPLAN",
+        "node": "replan",
+        "payload": {
+          "attempt": 2,
+          "strategy": "required_monthly",
+          "trigger_code": "NO_RESULT"
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 27,
+        "ts": "2026-11-18T07:28:11.153531+00:00",
+        "type": "NODE_EXIT",
+        "node": "replan",
+        "payload": {
+          "node": "replan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 2
+          }
+        },
+        "elapsed_ms": 16
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 28,
+        "ts": "2026-11-18T07:28:11.153531+00:00",
+        "type": "NODE_ENTER",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 2
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 29,
+        "ts": "2026-11-18T07:28:11.153531+00:00",
+        "type": "TOOL_CALL",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "args": {
+            "products": 60,
+            "terms": [
+              12,
+              24,
+              36
+            ]
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 30,
+        "ts": "2026-11-18T07:28:11.170219+00:00",
+        "type": "TOOL_RESULT",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 31,
+        "ts": "2026-11-18T07:28:11.170219+00:00",
+        "type": "NODE_EXIT",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 2
+          }
+        },
+        "elapsed_ms": 16
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 32,
+        "ts": "2026-11-18T07:28:11.170219+00:00",
+        "type": "NODE_ENTER",
+        "node": "replan",
+        "payload": {
+          "node": "replan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 2
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 33,
+        "ts": "2026-11-18T07:28:11.184708+00:00",
+        "type": "REPLAN",
+        "node": "replan",
+        "payload": {
+          "attempt": 3,
+          "strategy": "achievable_goal",
+          "trigger_code": "NO_RESULT"
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 34,
+        "ts": "2026-11-18T07:28:11.186874+00:00",
+        "type": "NODE_EXIT",
+        "node": "replan",
+        "payload": {
+          "node": "replan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 3
+          }
+        },
+        "elapsed_ms": 2
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 35,
+        "ts": "2026-11-18T07:28:11.186874+00:00",
+        "type": "NODE_ENTER",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 3
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 36,
+        "ts": "2026-11-18T07:28:11.186874+00:00",
+        "type": "TOOL_CALL",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "args": {
+            "products": 60,
+            "terms": [
+              12,
+              24,
+              36
+            ]
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 37,
+        "ts": "2026-11-18T07:28:11.186874+00:00",
+        "type": "TOOL_RESULT",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 38,
+        "ts": "2026-11-18T07:28:11.204396+00:00",
+        "type": "NODE_EXIT",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 3
+          }
+        },
+        "elapsed_ms": 17
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 39,
+        "ts": "2026-11-18T07:28:11.204396+00:00",
+        "type": "NODE_ENTER",
+        "node": "respond",
+        "payload": {
+          "node": "respond",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 3
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-c",
+        "seq": 40,
+        "ts": "2026-11-18T07:28:11.204396+00:00",
+        "type": "NODE_EXIT",
+        "node": "respond",
+        "payload": {
+          "node": "respond",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 50000000,
+              "save_trm": 6,
+              "monthly_capacity": 300000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 51,
+            "replan_count": 3
+          }
+        },
+        "elapsed_ms": 0
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Tool 하나 실패",
+    "session_id": "scn-1794986884-d",
+    "request": "2년 안에 1,200만원, 월 50만원으로 울릉도 수협 지점에서 상담받고 싶어",
+    "expected": "카카오 NO_RESULT 기록 후 상품 정보만으로 계속 진행",
+    "passed": true,
+    "error": null,
+    "elapsed_sec": 2.32,
+    "reply": "💰 목표 1,200만원 | 기간 24개월 | 월 납입 여력 50만원\n📅 기준: 2026년 10월 공시 (실제 창구 적용 금리와 다를 수 있습니다)\nℹ️ 공시 기준월(202610)은 조회월(202611)과 다르며 실제 적용 금리와 다를 수 있습니다.\n\n조건에 맞는 상품 조회 결과 9건 (세후·기본금리 기준, 금액 앞의 '약'은 근사치)\n\n① 한국산업은행 KDB 기업정기적금  ✅ 조건 충족\n   기본금리 3.57% (단리·정액적립식) · 24개월 · 월 500,000원\n   → 원금 12,000,000원 + 세후이자 약 377,520원 = 세후 약 12,377,520원 (기본금리 기준)\n   📝 우대조건 원문: 해당없음\n   🏢 가입방법: 영업점,인터넷 | 한도 미공시, 창구 확인 필요 (월 납입 한도로 해석)\n   📍 지점 정보: 해당 지역에서 영업점을 찾지 못했습니다.\n\n② 한국스탠다드차타드은행 퍼스트가계적금  ✅ 조건 충족\n   기본금리 3% (단리·정액적립식) · 24개월 · 월 500,000원\n   → 원금 12,000,000원 + 세후이자 약 317,250원 = 세후 약 12,317,250원 (기본금리 기준)\n   📝 우대조건 원문: 없음\n   🏢 가입방법: 영업점,인터넷,스마트폰 | 월 납입 한도 10,000,000원 (월 납입 한도로 해석)\n   ℹ️ 이 상품에는 자유적립식 옵션도 있으나 정액 기준 계산에서 제외했습니다\n   📍 지점 정보: 해당 지역에서 영업점을 찾지 못했습니다.\n\n③ 수협은행 Sh해양플라스틱Zero!적금 (정액적립식)  ✅ 조건 충족\n   기본금리 3% (단리·정액적립식) · 24개월 · 월 500,000원\n   → 원금 12,000,000원 + 세후이자 약 317,250원 = 세후 약 12,317,250원 (기본금리 기준)\n   ⚠️ 최고 우대금리 3.6%는 우대조건을 모두 충족할 때만 적용됩니다. 충족 여부를 확인할 수 없어 기본금리로 계산했습니다.\n      (모두 충족 시 최대 약 12,380,700원)\n   📝 우대조건 원문: * 최대우대금리:0.6%\n1. 해양플라스틱감축서약 : 0.1% (신규시) \n2. 해양환경 퀴즈 미션 : 0.2% (만기시) \n3. 입출금통장 최초신규 : 0.3% (만기시)\n4. 자동이체 출금실적 : 0.3% (만기시)\n - 수협신용카드 / 당행 펀드 / 수협체크카드\n   🏢 가입방법: 영업점,인터넷,스마트폰 | 월 납입 한도 1,000,000원 (월 납입 한도로 해석)\n   📍 울릉수협365코너 도동지점 · 경북 울릉군 울릉읍 도동길 59 [카카오맵 http://place.map.kakao.com/1837383238]\n\n제외한 상품: 가입 자격·경로 29건, 자유적립식 15건\n  ❌ 우리은행 WON적금 → 영업점 방문 가입이 불가한 상품입니다 (가입방법: 스마트폰,전화(텔레뱅킹)). 지점 방문 일정과 묶지 않았습니다.\n  ❌ 부산은행 저탄소 실천 적금 → 자유적립식 옵션은 정액 기준으로 계산하지 않았습니다.\n  ❌ 부산은행 BNK내맘대로 적금 → 자유적립식 옵션은 정액 기준으로 계산하지 않았습니다.\n  ❌ 부산은행 부산이라 좋다 Big적금 → 영업점 방문 가입이 불가한 상품입니다 (가입방법: 스마트폰). 지점 방문 일정과 묶지 않았습니다.\n  ❌ 제주은행 jbank 저금통적금 → 영업점 방문 가입이 불가한 상품입니다 (가입방법: 인터넷,스마트폰). 지점 방문 일정과 묶지 않았습니다.\n⚠️ search_bank_branches 조회 실패(NO_RESULT): 해당 지역에서 영업점을 찾지 못했습니다.\n⚠️ search_bank_branches 조회 실패(NO_RESULT): 해당 지역에서 영업점을 찾지 못했습니다.\n\n🔍 판단 근거: search_saving_products(60건) → get_product_detail(캐시) → search_bank_branches(울릉도 수협)\n\n---\n※ 본 안내는 금융감독원 금융상품통합비교공시 자료(202610 공시)를 조회한 결과이며, 금융·투자·재무 전문가의 조언을 대신하지 않습니다. 실제 적용 금리·한도·가입 조건 및 영업시간은 해당 금융회사에서 반드시 확인하십시오.",
+    "intent": "plan",
+    "conditions": {
+      "goal_amount": 12000000,
+      "save_trm": 24,
+      "monthly_capacity": 500000,
+      "region": "울릉도 수협",
+      "wants_visit": true,
+      "product_type": "saving"
+    },
+    "tools": [
+      "search_saving_products",
+      "get_product_detail",
+      "search_bank_branches",
+      "search_bank_branches",
+      "search_bank_branches"
+    ],
+    "replan_count": 0,
+    "replan_trace": [],
+    "tool_failures": [
+      {
+        "tool": "search_bank_branches",
+        "code": "NO_RESULT",
+        "message": "해당 지역에서 영업점을 찾지 못했습니다."
+      },
+      {
+        "tool": "search_bank_branches",
+        "code": "NO_RESULT",
+        "message": "해당 지역에서 영업점을 찾지 못했습니다."
+      }
+    ],
+    "events": [
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 1,
+        "ts": "2026-11-18T07:28:11.219381+00:00",
+        "type": "NODE_ENTER",
+        "node": "analyze",
+        "payload": {
+          "node": "analyze",
+          "state_summary": {
+            "intent": null,
+            "conditions": null,
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 2,
+        "ts": "2026-11-18T07:28:12.486086+00:00",
+        "type": "LLM_DECISION",
+        "node": "analyze",
+        "payload": {
+          "decision": "plan",
+          "reason": ""
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 3,
+        "ts": "2026-11-18T07:28:12.492526+00:00",
+        "type": "NODE_EXIT",
+        "node": "analyze",
+        "payload": {
+          "node": "analyze",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "울릉도 수협",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 1269
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 4,
+        "ts": "2026-11-18T07:28:12.492526+00:00",
+        "type": "NODE_ENTER",
+        "node": "clarify",
+        "payload": {
+          "node": "clarify",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "울릉도 수협",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 5,
+        "ts": "2026-11-18T07:28:12.492526+00:00",
+        "type": "NODE_EXIT",
+        "node": "clarify",
+        "payload": {
+          "node": "clarify",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "울릉도 수협",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 6,
+        "ts": "2026-11-18T07:28:12.505972+00:00",
+        "type": "NODE_ENTER",
+        "node": "plan",
+        "payload": {
+          "node": "plan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "울릉도 수협",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 7,
+        "ts": "2026-11-18T07:28:12.505972+00:00",
+        "type": "NODE_EXIT",
+        "node": "plan",
+        "payload": {
+          "node": "plan",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "울릉도 수협",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 8,
+        "ts": "2026-11-18T07:28:12.505972+00:00",
+        "type": "NODE_ENTER",
+        "node": "execute",
+        "payload": {
+          "node": "execute",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "울릉도 수협",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 9,
+        "ts": "2026-11-18T07:28:12.520942+00:00",
+        "type": "TOOL_CALL",
+        "node": "execute",
+        "payload": {
+          "tool": "search_saving_products",
+          "args": {
+            "product_type": "saving"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 10,
+        "ts": "2026-11-18T07:28:12.522169+00:00",
+        "type": "TOOL_RESULT",
+        "node": "execute",
+        "payload": {
+          "tool": "search_saving_products",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 11,
+        "ts": "2026-11-18T07:28:12.522169+00:00",
+        "type": "NODE_EXIT",
+        "node": "execute",
+        "payload": {
+          "node": "execute",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "울릉도 수협",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 1
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 12,
+        "ts": "2026-11-18T07:28:12.522169+00:00",
+        "type": "NODE_ENTER",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "울릉도 수협",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 13,
+        "ts": "2026-11-18T07:28:12.537984+00:00",
+        "type": "TOOL_CALL",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "args": {
+            "products": 60,
+            "terms": [
+              24
+            ]
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 14,
+        "ts": "2026-11-18T07:28:12.542583+00:00",
+        "type": "TOOL_RESULT",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 15,
+        "ts": "2026-11-18T07:28:12.542583+00:00",
+        "type": "NODE_EXIT",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "울릉도 수협",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 9,
+            "excluded": 44,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 4
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 16,
+        "ts": "2026-11-18T07:28:12.542583+00:00",
+        "type": "NODE_ENTER",
+        "node": "respond",
+        "payload": {
+          "node": "respond",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "울릉도 수협",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 9,
+            "excluded": 44,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 17,
+        "ts": "2026-11-18T07:28:12.555670+00:00",
+        "type": "TOOL_CALL",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "args": {
+            "region": "울릉도 수협",
+            "bank_name": "한국산업은행"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 18,
+        "ts": "2026-11-18T07:28:12.926477+00:00",
+        "type": "TOOL_RESULT",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "ok": false,
+          "error_code": "NO_RESULT",
+          "result_count": null,
+          "cached": false
+        },
+        "elapsed_ms": 369
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 19,
+        "ts": "2026-11-18T07:28:12.926477+00:00",
+        "type": "TOOL_CALL",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "args": {
+            "region": "울릉도 수협",
+            "bank_name": "한국스탠다드차타드은행"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 20,
+        "ts": "2026-11-18T07:28:13.305810+00:00",
+        "type": "TOOL_RESULT",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "ok": false,
+          "error_code": "NO_RESULT",
+          "result_count": null,
+          "cached": false
+        },
+        "elapsed_ms": 379
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 21,
+        "ts": "2026-11-18T07:28:13.307350+00:00",
+        "type": "TOOL_CALL",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "args": {
+            "region": "울릉도 수협",
+            "bank_name": "수협은행"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 22,
+        "ts": "2026-11-18T07:28:13.489871+00:00",
+        "type": "TOOL_RESULT",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "ok": true,
+          "error_code": null,
+          "result_count": 1,
+          "cached": false
+        },
+        "elapsed_ms": 182
+      },
+      {
+        "session_id": "scn-1794986884-d",
+        "seq": 23,
+        "ts": "2026-11-18T07:28:13.513093+00:00",
+        "type": "NODE_EXIT",
+        "node": "respond",
+        "payload": {
+          "node": "respond",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "울릉도 수협",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 9,
+            "excluded": 44,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 957
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Tool 불필요",
+    "session_id": "scn-1794986884-e",
+    "request": "적금이랑 예금이 뭐가 달라?",
+    "expected": "계획 단계 생략, Tool 호출 0회, 즉시 응답",
+    "passed": true,
+    "error": null,
+    "elapsed_sec": 3.64,
+    "reply": "적금은 정해진 기간 동안 매달 일정 금액을 저축하는 방식으로, 만기 시 이자를 포함한 총액을 받는 상품이에요. 반면 예금은 한 번에 큰 금액을 맡기고, 일정 기간 후에 이자를 포함해 찾는 방식이에요. 적금은 꾸준한 저축을 통해 목표를 이루는 데 좋고, 예금은 한 번에 큰 금액을 안전하게 보관하고 싶을 때 유리해요. 두 상품 모두 안전하게 돈을 불릴 수 있는 방법이랍니다.\n\n---\n※ 본 안내는 일반적인 설명이며 금융·투자·재무 전문가의 조언을 대신하지 않습니다. 실제 금리·한도·가입 조건은 해당 금융회사에서 반드시 확인하십시오.",
+    "intent": "fact",
+    "conditions": {
+      "product_type": "saving",
+      "wants_visit": false
+    },
+    "tools": [],
+    "replan_count": 0,
+    "replan_trace": [],
+    "tool_failures": [],
+    "events": [
+      {
+        "session_id": "scn-1794986884-e",
+        "seq": 1,
+        "ts": "2026-11-18T07:28:13.523333+00:00",
+        "type": "NODE_ENTER",
+        "node": "analyze",
+        "payload": {
+          "node": "analyze",
+          "state_summary": {
+            "intent": null,
+            "conditions": null,
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-e",
+        "seq": 2,
+        "ts": "2026-11-18T07:28:14.475719+00:00",
+        "type": "LLM_DECISION",
+        "node": "analyze",
+        "payload": {
+          "decision": "fact",
+          "reason": "사용자가 금융 개념에 대해 질문함"
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-e",
+        "seq": 3,
+        "ts": "2026-11-18T07:28:14.491583+00:00",
+        "type": "NODE_EXIT",
+        "node": "analyze",
+        "payload": {
+          "node": "analyze",
+          "state_summary": {
+            "intent": "fact",
+            "conditions": {
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 968
+      },
+      {
+        "session_id": "scn-1794986884-e",
+        "seq": 4,
+        "ts": "2026-11-18T07:28:14.492484+00:00",
+        "type": "NODE_ENTER",
+        "node": "clarify",
+        "payload": {
+          "node": "clarify",
+          "state_summary": {
+            "intent": "fact",
+            "conditions": {
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-e",
+        "seq": 5,
+        "ts": "2026-11-18T07:28:14.501942+00:00",
+        "type": "NODE_EXIT",
+        "node": "clarify",
+        "payload": {
+          "node": "clarify",
+          "state_summary": {
+            "intent": "fact",
+            "conditions": {
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-e",
+        "seq": 6,
+        "ts": "2026-11-18T07:28:14.506292+00:00",
+        "type": "NODE_ENTER",
+        "node": "respond",
+        "payload": {
+          "node": "respond",
+          "state_summary": {
+            "intent": "fact",
+            "conditions": {
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-e",
+        "seq": 7,
+        "ts": "2026-11-18T07:28:17.161440+00:00",
+        "type": "NODE_EXIT",
+        "node": "respond",
+        "payload": {
+          "node": "respond",
+          "state_summary": {
+            "intent": "fact",
+            "conditions": {
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 2654
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "title": "조건 부족 되묻기",
+    "session_id": "scn-1794986884-f",
+    "request": "1,000만원 모으고 싶어",
+    "expected": "기간·월 납입 여력이 없어 Tool 호출 전에 되묻기, 임의 가정 없음",
+    "passed": true,
+    "error": null,
+    "elapsed_sec": 1.1,
+    "reply": "계획을 세우려면 목표 금액, 저축 기간, 월 납입 여력 중 최소 2가지가 필요합니다.\n💰 목표 1,000만원\n아직 알려주지 않으신 항목: 저축 기간, 월 납입 여력. 알려주시면 이어서 조회하겠습니다.\n\n---\n※ 본 안내는 일반적인 설명이며 금융·투자·재무 전문가의 조언을 대신하지 않습니다. 실제 금리·한도·가입 조건은 해당 금융회사에서 반드시 확인하십시오.",
+    "intent": "plan",
+    "conditions": {
+      "goal_amount": 10000000,
+      "product_type": "saving",
+      "wants_visit": false
+    },
+    "tools": [],
+    "replan_count": 0,
+    "replan_trace": [],
+    "tool_failures": [],
+    "events": [
+      {
+        "session_id": "scn-1794986884-f",
+        "seq": 1,
+        "ts": "2026-11-18T07:28:17.161440+00:00",
+        "type": "NODE_ENTER",
+        "node": "analyze",
+        "payload": {
+          "node": "analyze",
+          "state_summary": {
+            "intent": null,
+            "conditions": null,
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-f",
+        "seq": 2,
+        "ts": "2026-11-18T07:28:18.241986+00:00",
+        "type": "LLM_DECISION",
+        "node": "analyze",
+        "payload": {
+          "decision": "plan",
+          "reason": ""
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-f",
+        "seq": 3,
+        "ts": "2026-11-18T07:28:18.247256+00:00",
+        "type": "NODE_EXIT",
+        "node": "analyze",
+        "payload": {
+          "node": "analyze",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 10000000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 1071
+      },
+      {
+        "session_id": "scn-1794986884-f",
+        "seq": 4,
+        "ts": "2026-11-18T07:28:18.252166+00:00",
+        "type": "NODE_ENTER",
+        "node": "clarify",
+        "payload": {
+          "node": "clarify",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 10000000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-f",
+        "seq": 5,
+        "ts": "2026-11-18T07:28:18.255166+00:00",
+        "type": "LLM_DECISION",
+        "node": "clarify",
+        "payload": {
+          "decision": "ask_user",
+          "reason": "조건 부족: save_trm, monthly_capacity"
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-f",
+        "seq": 6,
+        "ts": "2026-11-18T07:28:18.260166+00:00",
+        "type": "NODE_EXIT",
+        "node": "clarify",
+        "payload": {
+          "node": "clarify",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 10000000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 5
+      },
+      {
+        "session_id": "scn-1794986884-f",
+        "seq": 7,
+        "ts": "2026-11-18T07:28:18.263728+00:00",
+        "type": "NODE_ENTER",
+        "node": "respond",
+        "payload": {
+          "node": "respond",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 10000000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-f",
+        "seq": 8,
+        "ts": "2026-11-18T07:28:18.263728+00:00",
+        "type": "NODE_EXIT",
+        "node": "respond",
+        "payload": {
+          "node": "respond",
+          "state_summary": {
+            "intent": "plan",
+            "conditions": {
+              "goal_amount": 10000000,
+              "product_type": "saving",
+              "wants_visit": false
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 0
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "title": "후속 요청(지역만 변경)",
+    "session_id": "scn-1794986884-a",
+    "request": "지역만 강남으로 바꿔줘",
+    "expected": "시나리오 1의 나머지 조건 유지, 금감원은 캐시, 카카오만 다시 호출",
+    "passed": true,
+    "error": null,
+    "elapsed_sec": 1.91,
+    "reply": "💰 목표 1,200만원 | 기간 24개월 | 월 납입 여력 50만원\n📅 기준: 2026년 10월 공시 (실제 창구 적용 금리와 다를 수 있습니다)\nℹ️ 공시 기준월(202610)은 조회월(202611)과 다르며 실제 적용 금리와 다를 수 있습니다.\n\n조건에 맞는 상품 조회 결과 9건 (세후·기본금리 기준, 금액 앞의 '약'은 근사치)\n\n① 한국산업은행 KDB 기업정기적금  ✅ 조건 충족\n   기본금리 3.57% (단리·정액적립식) · 24개월 · 월 500,000원\n   → 원금 12,000,000원 + 세후이자 약 377,520원 = 세후 약 12,377,520원 (기본금리 기준)\n   📝 우대조건 원문: 해당없음\n   🏢 가입방법: 영업점,인터넷 | 한도 미공시, 창구 확인 필요 (월 납입 한도로 해석)\n   📍 한국산업은행 강남지점 · 서울 강남구 영동대로 421 · 대표번호 02-560-0300 [카카오맵 http://place.map.kakao.com/8634199]\n\n② 한국스탠다드차타드은행 퍼스트가계적금  ✅ 조건 충족\n   기본금리 3% (단리·정액적립식) · 24개월 · 월 500,000원\n   → 원금 12,000,000원 + 세후이자 약 317,250원 = 세후 약 12,317,250원 (기본금리 기준)\n   📝 우대조건 원문: 없음\n   🏢 가입방법: 영업점,인터넷,스마트폰 | 월 납입 한도 10,000,000원 (월 납입 한도로 해석)\n   ℹ️ 이 상품에는 자유적립식 옵션도 있으나 정액 기준 계산에서 제외했습니다\n   📍 SC제일은행 도곡동지점 · 서울 강남구 언주로 337 · 대표번호 02-553-3318 [카카오맵 http://place.map.kakao.com/8068725]\n\n③ 수협은행 Sh해양플라스틱Zero!적금 (정액적립식)  ✅ 조건 충족\n   기본금리 3% (단리·정액적립식) · 24개월 · 월 500,000원\n   → 원금 12,000,000원 + 세후이자 약 317,250원 = 세후 약 12,317,250원 (기본금리 기준)\n   ⚠️ 최고 우대금리 3.6%는 우대조건을 모두 충족할 때만 적용됩니다. 충족 여부를 확인할 수 없어 기본금리로 계산했습니다.\n      (모두 충족 시 최대 약 12,380,700원)\n   📝 우대조건 원문: * 최대우대금리:0.6%\n1. 해양플라스틱감축서약 : 0.1% (신규시) \n2. 해양환경 퀴즈 미션 : 0.2% (만기시) \n3. 입출금통장 최초신규 : 0.3% (만기시)\n4. 자동이체 출금실적 : 0.3% (만기시)\n - 수협신용카드 / 당행 펀드 / 수협체크카드\n   🏢 가입방법: 영업점,인터넷,스마트폰 | 월 납입 한도 1,000,000원 (월 납입 한도로 해석)\n   📍 Sh수협은행 테헤란로금융센터 · 서울 강남구 테헤란로 418 · 대표번호 02-563-7044 [카카오맵 http://place.map.kakao.com/9153503]\n\n제외한 상품: 가입 자격·경로 29건, 자유적립식 15건\n  ❌ 우리은행 WON적금 → 영업점 방문 가입이 불가한 상품입니다 (가입방법: 스마트폰,전화(텔레뱅킹)). 지점 방문 일정과 묶지 않았습니다.\n  ❌ 부산은행 저탄소 실천 적금 → 자유적립식 옵션은 정액 기준으로 계산하지 않았습니다.\n  ❌ 부산은행 BNK내맘대로 적금 → 자유적립식 옵션은 정액 기준으로 계산하지 않았습니다.\n  ❌ 부산은행 부산이라 좋다 Big적금 → 영업점 방문 가입이 불가한 상품입니다 (가입방법: 스마트폰). 지점 방문 일정과 묶지 않았습니다.\n  ❌ 제주은행 jbank 저금통적금 → 영업점 방문 가입이 불가한 상품입니다 (가입방법: 인터넷,스마트폰). 지점 방문 일정과 묶지 않았습니다.\n\n🗓 방문 희망: 2026-11-20 14:00 — 영업일입니다 (영업시간은 지점에 확인하세요)\n\n🔍 판단 근거: search_saving_products(60건) → get_product_detail(캐시) → check_business_day(2026-11-20) → search_bank_branches(강남)\n\n---\n※ 본 안내는 금융감독원 금융상품통합비교공시 자료(202610 공시)를 조회한 결과이며, 금융·투자·재무 전문가의 조언을 대신하지 않습니다. 실제 적용 금리·한도·가입 조건 및 영업시간은 해당 금융회사에서 반드시 확인하십시오.",
+    "intent": "modify",
+    "conditions": {
+      "goal_amount": 12000000,
+      "save_trm": 24,
+      "monthly_capacity": 500000,
+      "region": "강남",
+      "plan_date": "2026-11-20",
+      "start_time": "14:00",
+      "wants_visit": true,
+      "product_type": "saving"
+    },
+    "tools": [
+      "search_saving_products",
+      "check_business_day",
+      "get_product_detail",
+      "search_bank_branches",
+      "search_bank_branches",
+      "search_bank_branches"
+    ],
+    "replan_count": 0,
+    "replan_trace": [],
+    "tool_failures": [],
+    "events": [
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 26,
+        "ts": "2026-11-18T07:28:18.263728+00:00",
+        "type": "NODE_ENTER",
+        "node": "analyze",
+        "payload": {
+          "node": "analyze",
+          "state_summary": {
+            "intent": null,
+            "conditions": null,
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 27,
+        "ts": "2026-11-18T07:28:19.540006+00:00",
+        "type": "LLM_DECISION",
+        "node": "analyze",
+        "payload": {
+          "decision": "modify",
+          "reason": ""
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 28,
+        "ts": "2026-11-18T07:28:19.544000+00:00",
+        "type": "NODE_EXIT",
+        "node": "analyze",
+        "payload": {
+          "node": "analyze",
+          "state_summary": {
+            "intent": "modify",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "강남",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 1267
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 29,
+        "ts": "2026-11-18T07:28:19.544000+00:00",
+        "type": "NODE_ENTER",
+        "node": "clarify",
+        "payload": {
+          "node": "clarify",
+          "state_summary": {
+            "intent": "modify",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "강남",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 30,
+        "ts": "2026-11-18T07:28:19.544000+00:00",
+        "type": "NODE_EXIT",
+        "node": "clarify",
+        "payload": {
+          "node": "clarify",
+          "state_summary": {
+            "intent": "modify",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "강남",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 31,
+        "ts": "2026-11-18T07:28:19.559638+00:00",
+        "type": "NODE_ENTER",
+        "node": "plan",
+        "payload": {
+          "node": "plan",
+          "state_summary": {
+            "intent": "modify",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "강남",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 32,
+        "ts": "2026-11-18T07:28:19.561231+00:00",
+        "type": "NODE_EXIT",
+        "node": "plan",
+        "payload": {
+          "node": "plan",
+          "state_summary": {
+            "intent": "modify",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "강남",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 33,
+        "ts": "2026-11-18T07:28:19.569385+00:00",
+        "type": "NODE_ENTER",
+        "node": "execute",
+        "payload": {
+          "node": "execute",
+          "state_summary": {
+            "intent": "modify",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "강남",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 34,
+        "ts": "2026-11-18T07:28:19.569385+00:00",
+        "type": "TOOL_CALL",
+        "node": "execute",
+        "payload": {
+          "tool": "search_saving_products",
+          "args": {
+            "product_type": "saving"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 35,
+        "ts": "2026-11-18T07:28:19.577631+00:00",
+        "type": "TOOL_RESULT",
+        "node": "execute",
+        "payload": {
+          "tool": "search_saving_products",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 36,
+        "ts": "2026-11-18T07:28:19.577631+00:00",
+        "type": "TOOL_CALL",
+        "node": "execute",
+        "payload": {
+          "tool": "check_business_day",
+          "args": {
+            "plan_date": "2026-11-20"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 37,
+        "ts": "2026-11-18T07:28:19.584223+00:00",
+        "type": "TOOL_RESULT",
+        "node": "execute",
+        "payload": {
+          "tool": "check_business_day",
+          "ok": true,
+          "error_code": null,
+          "result_count": null,
+          "cached": false
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 38,
+        "ts": "2026-11-18T07:28:19.584223+00:00",
+        "type": "NODE_EXIT",
+        "node": "execute",
+        "payload": {
+          "node": "execute",
+          "state_summary": {
+            "intent": "modify",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "강남",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 14
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 39,
+        "ts": "2026-11-18T07:28:19.596005+00:00",
+        "type": "NODE_ENTER",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "modify",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "강남",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 0,
+            "excluded": 0,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 40,
+        "ts": "2026-11-18T07:28:19.596005+00:00",
+        "type": "TOOL_CALL",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "args": {
+            "products": 60,
+            "terms": [
+              24
+            ]
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 41,
+        "ts": "2026-11-18T07:28:19.596005+00:00",
+        "type": "TOOL_RESULT",
+        "node": "judge",
+        "payload": {
+          "tool": "get_product_detail",
+          "ok": true,
+          "error_code": null,
+          "result_count": 60,
+          "cached": true
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 42,
+        "ts": "2026-11-18T07:28:19.596005+00:00",
+        "type": "NODE_EXIT",
+        "node": "judge",
+        "payload": {
+          "node": "judge",
+          "state_summary": {
+            "intent": "modify",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "강남",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 9,
+            "excluded": 44,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 0
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 43,
+        "ts": "2026-11-18T07:28:19.610488+00:00",
+        "type": "NODE_ENTER",
+        "node": "respond",
+        "payload": {
+          "node": "respond",
+          "state_summary": {
+            "intent": "modify",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "강남",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 9,
+            "excluded": 44,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 44,
+        "ts": "2026-11-18T07:28:19.610488+00:00",
+        "type": "TOOL_CALL",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "args": {
+            "region": "강남",
+            "bank_name": "한국산업은행"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 45,
+        "ts": "2026-11-18T07:28:19.796620+00:00",
+        "type": "TOOL_RESULT",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "ok": true,
+          "error_code": null,
+          "result_count": 5,
+          "cached": false
+        },
+        "elapsed_ms": 186
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 46,
+        "ts": "2026-11-18T07:28:19.796620+00:00",
+        "type": "TOOL_CALL",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "args": {
+            "region": "강남",
+            "bank_name": "한국스탠다드차타드은행"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 47,
+        "ts": "2026-11-18T07:28:19.984362+00:00",
+        "type": "TOOL_RESULT",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "ok": true,
+          "error_code": null,
+          "result_count": 5,
+          "cached": false
+        },
+        "elapsed_ms": 173
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 48,
+        "ts": "2026-11-18T07:28:19.988362+00:00",
+        "type": "TOOL_CALL",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "args": {
+            "region": "강남",
+            "bank_name": "수협은행"
+          }
+        },
+        "elapsed_ms": null
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 49,
+        "ts": "2026-11-18T07:28:20.163825+00:00",
+        "type": "TOOL_RESULT",
+        "node": "respond",
+        "payload": {
+          "tool": "search_bank_branches",
+          "ok": true,
+          "error_code": null,
+          "result_count": 5,
+          "cached": false
+        },
+        "elapsed_ms": 170
+      },
+      {
+        "session_id": "scn-1794986884-a",
+        "seq": 50,
+        "ts": "2026-11-18T07:28:20.171322+00:00",
+        "type": "NODE_EXIT",
+        "node": "respond",
+        "payload": {
+          "node": "respond",
+          "state_summary": {
+            "intent": "modify",
+            "conditions": {
+              "goal_amount": 12000000,
+              "save_trm": 24,
+              "monthly_capacity": 500000,
+              "region": "강남",
+              "plan_date": "2026-11-20",
+              "start_time": "14:00",
+              "wants_visit": true,
+              "product_type": "saving"
+            },
+            "candidates": 9,
+            "excluded": 44,
+            "replan_count": 0
+          }
+        },
+        "elapsed_ms": 560
+      }
+    ]
+  }
+]

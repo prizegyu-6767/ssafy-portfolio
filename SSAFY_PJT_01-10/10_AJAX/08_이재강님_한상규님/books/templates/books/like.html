@@ -1,0 +1,12 @@
+<button
+  type="button"
+  id="like-btn"
+  class="btn btn-sm {% if is_liked %}btn-success{% else %}btn-outline-success{% endif %}"
+  data-action="like"
+  data-url="{% url 'books:likes' book.pk thread.pk %}"
+  aria-pressed="{% if is_liked %}true{% else %}false{% endif %}"
+>
+  <span class="like-icon" aria-hidden="true">{% if is_liked %}♥{% else %}♡{% endif %}</span>
+  <span class="like-label">{% if is_liked %}좋아요 취소{% else %}좋아요{% endif %}</span>
+</button>
+<span class="ms-2">♥ <span id="likes-count">{{ thread.likes.count }}</span>명</span>

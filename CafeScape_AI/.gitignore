@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.vscode/
+chroma_db/
+chroma_db_backup*/
+*.sqlite3
+*.sqlite3-*
+verification_run*.json
+.pytest_cache/
+.DS_Store
+Thumbs.db
+desktop.ini

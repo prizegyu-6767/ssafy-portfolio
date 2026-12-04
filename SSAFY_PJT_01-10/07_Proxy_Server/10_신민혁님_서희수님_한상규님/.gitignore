@@ -1,0 +1,30 @@
+# ── 비밀 정보 (GMS Key) ─────────────────────────
+.env
+*.env
+!.env.example
+
+# ── Python / 가상환경 ───────────────────────────
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Django 실행 산출물 ──────────────────────────
+db.sqlite3
+db.sqlite3-journal
+*.log
+# 생성된 이미지·음성 (media/images, media/chat/images, media/chat/audio)
+media/
+
+# ── 에디터 / OS ─────────────────────────────────
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini

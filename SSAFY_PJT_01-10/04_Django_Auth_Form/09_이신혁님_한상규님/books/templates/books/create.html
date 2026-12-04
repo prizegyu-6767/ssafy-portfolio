@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row">
+  <div class="col-md-8 mx-auto">
+    <h1 class="mb-4">도서 등록 페이지</h1>
+    <form action="{% url 'books:create' %}" method="POST">
+      {% csrf_token %}
+      {% include 'form_fields.html' %}
+      <button type="submit" class="btn btn-primary">제출</button>
+      <a href="{% url 'books:index' %}" class="btn btn-secondary">취소</a>
+    </form>
+    <p class="form-text mt-3">※ 등록 시 저자 이름으로 작가 정보를 검색·생성하므로 몇 초 걸릴 수 있습니다.</p>
+  </div>
+</div>
+{% endblock content %}

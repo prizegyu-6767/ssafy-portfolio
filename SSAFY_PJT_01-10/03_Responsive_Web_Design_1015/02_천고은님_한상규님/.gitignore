@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+.vscode/
+venv/
+.venv/
+__pycache__/

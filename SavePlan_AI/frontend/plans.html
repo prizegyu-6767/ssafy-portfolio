@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SavePlan AI — 저장한 계획</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>💰 SavePlan AI</h1>
+    <nav><a href="index.html">대화</a><a class="active" href="plans.html">저장한 계획</a></nav>
+  </header>
+  <div id="banner" hidden></div>
+  <main class="plans">
+    <div id="toast" hidden></div>
+    <div id="list-root"><div class="empty">불러오는 중…</div></div>
+    <p class="empty">※ 금액은 공시 기준월 금리의 기본금리 기준 세후 근사치이며, 실제 적용 금리·영업시간은 해당 금융회사에서 확인하세요. 전문가의 조언을 대신하지 않습니다.</p>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/plans.js"></script>
+</body>
+</html>

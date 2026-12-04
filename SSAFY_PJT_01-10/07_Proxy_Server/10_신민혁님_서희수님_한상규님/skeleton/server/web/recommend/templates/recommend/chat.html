@@ -1,0 +1,124 @@
+{% extends 'base.html' %}
+
+{% block css %}
+<style>
+  .chat-layout { display: flex; gap: 20px; align-items: flex-start; }
+  .chat-side { width: 240px; flex-shrink: 0; background: #fff; border: 1px solid #dfe3ea; border-radius: 8px; padding: 14px; }
+  .chat-side h3 { margin: 0 0 10px; font-size: 15px; color: #555; }
+  .chat-side .new { display: block; margin-bottom: 12px; padding: 8px 10px; background: #2b3a55; color: #fff; border-radius: 6px; text-align: center; text-decoration: none; font-size: 14px; }
+  .chat-side ul { list-style: none; margin: 0; padding: 0; }
+  .chat-side li a { display: block; padding: 7px 8px; border-radius: 6px; color: #333; font-size: 14px; text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .chat-side li a:hover { background: #f0f4fa; }
+  .chat-side li a.active { background: #e3eaf6; font-weight: bold; }
+  .chat-main { flex: 1; min-width: 0; background: #fff; border: 1px solid #dfe3ea; border-radius: 8px; padding: 18px; }
+  .chat-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+  .chat-toolbar form { margin: 0; }
+  .chat-toolbar button { margin-top: 0; padding: 6px 12px; font-size: 13px; }
+  .chat-toolbar button.off { background: #9aa4b5; }
+  .flash { list-style: none; margin: 0 0 12px; padding: 0; }
+  .flash li { padding: 10px 12px; border-radius: 6px; margin-bottom: 6px; font-size: 14px; }
+  .flash .error { background: #fdecea; color: #922b21; }
+  .flash .warning { background: #fff4e5; color: #8a5a00; }
+  .flash .info { background: #f0f4fa; color: #2b3a55; }
+  .bubbles { display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px; }
+  .bubble { max-width: 78%; padding: 10px 14px; border-radius: 12px; line-height: 1.6; font-size: 15px; }
+  .bubble .text { white-space: pre-wrap; }
+  .bubble.user { align-self: flex-end; background: #2b3a55; color: #fff; border-bottom-right-radius: 2px; }
+  .bubble.assistant { align-self: flex-start; background: #f0f4fa; color: #222; border-bottom-left-radius: 2px; }
+  .bubble img.cover { display: block; margin-top: 8px; max-width: 320px; }
+  .bubble audio { display: block; margin-top: 8px; width: 100%; max-width: 360px; }
+  .bubble .model { margin-top: 6px; font-size: 12px; color: #667; }
+  .bubble form { margin: 0; }
+  .bubble form button { margin-top: 8px; padding: 6px 12px; font-size: 13px; background: #5a6a8a; }
+  .divider { text-align: center; color: #889; font-size: 13px; margin: 4px 0; }
+  .summary-box { font-size: 13px; color: #445; background: #fafbfd; border: 1px dashed #c9d0db; border-radius: 6px; padding: 8px 12px; }
+  .summary-box summary { cursor: pointer; }
+  .summary-box div { white-space: pre-wrap; margin-top: 8px; }
+  .empty { color: #888; font-size: 14px; }
+  .chat-form label.check { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+  .chat-form label.check input { width: auto; }
+  .hint { margin-top: 8px; font-size: 13px; color: #8a5a00; }
+</style>
+{% endblock css %}
+
+{% block content %}
+<div class="chat-layout">
+  <aside class="chat-side">
+    <a class="new" href="{% url 'recommend:chat' %}">+ 새 대화</a>
+    <h3>대화방</h3>
+    <ul>
+      {% for c in conversations %}
+        <li><a href="{% url 'recommend:chat_detail' c.pk %}" {% if conversation and c.pk == conversation.pk %}class="active"{% endif %}>{{ c.title|default:"(제목 없음)" }}</a></li>
+      {% empty %}
+        <li class="empty">아직 대화가 없습니다.</li>
+      {% endfor %}
+    </ul>
+  </aside>
+
+  <section class="chat-main">
+    {% if messages %}
+      <ul class="flash">
+        {% for message in messages %}
+          <li class="{{ message.tags }}">{{ message }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+
+    {% if conversation %}
+      <div class="chat-toolbar">
+        <strong>{{ conversation.title|default:"(제목 없음)" }}</strong>
+        <form method="post" action="{% url 'recommend:chat_tts_toggle' conversation.pk %}">
+          {% csrf_token %}
+          {% if conversation.tts_enabled %}
+            <button type="submit">🔊 음성 읽기 ON</button>
+          {% else %}
+            <button type="submit" class="off">🔇 음성 읽기 OFF</button>
+          {% endif %}
+        </form>
+      </div>
+
+      <div class="bubbles">
+        {% for msg in chat_messages %}
+          <div class="bubble {{ msg.role }}">
+            <div class="text">{{ msg.content }}</div>
+            {% if msg.role == 'assistant' %}
+              {% if msg.image %}
+                <img class="cover" src="{{ msg.image.url }}" alt="표지 이미지">
+              {% endif %}
+              {% if msg.audio %}
+                <audio controls src="{{ msg.audio.url }}" {% if msg.pk == last_answer_pk %}autoplay{% endif %}></audio>
+              {% endif %}
+              {% if msg.model_used %}<div class="model">사용된 모델: {{ msg.model_used }}</div>{% endif %}
+              {% if not msg.image %}
+                <form method="post" action="{% url 'recommend:chat_cover' conversation.pk msg.pk %}">
+                  {% csrf_token %}
+                  <button type="submit">표지 만들기</button>
+                </form>
+              {% endif %}
+            {% endif %}
+          </div>
+          {% if msg.pk == last_summarized_pk %}
+            <div class="divider">─ 이전 대화가 요약되었습니다 ─</div>
+            <details class="summary-box"><summary>요약 보기</summary><div>{{ conversation.summary }}</div></details>
+          {% endif %}
+        {% empty %}
+          <p class="empty">대화가 없습니다.</p>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p class="empty">읽고 싶은 책에 대해 말을 걸어 보세요. 첫 메시지를 보내면 새 대화방이 만들어집니다.</p>
+    {% endif %}
+
+    <form class="chat-form" method="post" action="{% if conversation %}{% url 'recommend:chat_detail' conversation.pk %}{% else %}{% url 'recommend:chat' %}{% endif %}" novalidate>
+      {% csrf_token %}
+      {{ form }}
+      <label class="check">
+        <input type="checkbox" name="use_tier_routing" {% if conversation.use_tier_routing %}checked{% endif %}>
+        요청 난이도에 따라 모델 자동 선택
+      </label>
+      <button type="submit">보내기</button>
+      <p class="hint">⏳ 한 턴에 답변과 음성(표지 포함 시 더 오래)까지 만들면 20~30초 걸릴 수 있습니다. 한 번만 눌러 주세요.</p>
+    </form>
+  </section>
+</div>
+{% endblock content %}

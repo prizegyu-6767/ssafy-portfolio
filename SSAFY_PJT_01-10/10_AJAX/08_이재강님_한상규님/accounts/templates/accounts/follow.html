@@ -1,0 +1,14 @@
+<div>
+  팔로워: <span id="followers-count">{{ person.followers.count }}</span><br>
+  팔로잉: <span id="followings-count">{{ person.followings.count }}</span>
+</div>
+{% if user.is_authenticated and user != person %}
+  <button
+    type="button"
+    id="follow-btn"
+    class="btn {% if is_followed %}btn-outline-success{% else %}btn-success{% endif %}"
+    data-action="follow"
+    data-url="{% url 'accounts:follow' person.pk %}"
+    aria-pressed="{% if is_followed %}true{% else %}false{% endif %}"
+  >{% if is_followed %}언팔로우{% else %}팔로우{% endif %}</button>
+{% endif %}

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ThRead - Bestseller</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    >
+    <style>
+      /* 폰트 정의 */
+      @font-face {
+        font-family: "SBAggro_L";
+        src: url("assets/fonts/SBAggroOTF_L.ttf") format("truetype");
+      }
+
+      @font-face {
+        font-family: "GmarketSansTTFMedium";
+        src: url("assets/fonts/GmarketSansTTFMedium.ttf") format("truetype");
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        color: #333;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+      }
+
+      /* F303: 제목은 왼쪽, Carousel은 오른쪽에 배치합니다. */
+      .bestseller-container {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+      }
+
+      .section-title {
+        font-family: "GmarketSansTTFMedium", sans-serif;
+        font-size: 1.4rem;
+        font-weight: 700;
+      }
+
+      .bestseller-container > .section-title {
+        flex-shrink: 0;
+      }
+
+      .bestseller .carousel {
+        flex: 1;
+        min-width: 0;
+        padding-right: 40px;
+      }
+
+      .book-list {
+        display: flex;
+        justify-content: center;
+        gap: 24px;
+      }
+
+      .book-item {
+        flex: 0 0 150px;
+        width: 150px;
+        margin: 0;
+        text-align: center;
+      }
+
+      /* 명세에 따라 표지 크기를 고정합니다. */
+      .book-item img {
+        width: 150px;
+        height: 220px;
+        object-fit: cover;
+      }
+
+      .book-item figcaption {
+        margin-top: 10px;
+        color: #666;
+        font-size: 0.8rem;
+      }
+
+      .bestseller .carousel-control-next {
+        width: 36px;
+      }
+
+      .bestseller .carousel-control-next-icon {
+        border-radius: 50%;
+        background-color: #fe4a51;
+      }
+
+      @media (max-width: 991.98px) {
+        .bestseller-container {
+          flex-direction: column;
+          align-items: stretch;
+        }
+        .book-list {
+          display: grid;
+          grid-template-columns: repeat(2, 150px);
+          /* 320px 등 아주 좁은 화면은 책 목록 내부에서만 스크롤합니다. */
+          overflow-x: auto;
+        }
+      }
+
+      @media (max-width: 575.98px) {
+        /* Next 버튼을 표지 위의 별도 공간으로 옮겨 표지와 겹치지 않게 합니다. */
+        .bestseller .carousel {
+          padding-top: 44px;
+          padding-right: 0;
+        }
+        .bestseller .carousel-control-next {
+          top: 0;
+          bottom: auto;
+          height: 32px;
+        }
+      }
+
+      @media (max-width: 375px) {
+
+        /* 작은 화면에서도 150px 표지를 유지하고 내부에서 스크롤합니다. */
+        .book-list {
+          justify-content: start;
+          overflow-x: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- 베스트셀러 섹션 -->
+    <section class="bestseller py-5">
+      <div class="container bestseller-container">
+        <h3 class="section-title">베스트셀러</h3>
+
+        <!-- data-bs-ride와 interval로 5초 간격 자동 전환합니다. -->
+        <div
+          id="bestsellerCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+          data-bs-interval="5000"
+        >
+          <div class="carousel-inner">
+
+            <!-- 슬라이드 1: 4권씩 묶습니다. -->
+            <div class="carousel-item active">
+              <div class="book-list">
+
+                <!-- 도서 1: 이미지 경로와 제목을 함께 수정하세요. -->
+                <figure class="book-item">
+                  <img src="assets/bestsellers/img1.jpeg" alt="소년이 온다 표지">
+                  <figcaption>소년이 온다</figcaption>
+                </figure>
+
+                <!-- 도서 2: 이미지 경로와 제목을 함께 수정하세요. -->
+                <figure class="book-item">
+                  <img src="assets/bestsellers/img2.jpeg" alt="채식주의자 표지">
+                  <figcaption>채식주의자</figcaption>
+                </figure>
+
+                <!-- 도서 3: 이미지 경로와 제목을 함께 수정하세요. -->
+                <figure class="book-item">
+                  <img src="assets/bestsellers/img3.jpeg" alt="대온실 수리 보고서 표지">
+                  <figcaption>대온실 수리 보고서</figcaption>
+                </figure>
+
+                <!-- 도서 4: 이미지 경로와 제목을 함께 수정하세요. -->
+                <figure class="book-item">
+                  <img src="assets/bestsellers/img4.jpeg" alt="급류 표지">
+                  <figcaption>급류</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <!-- 슬라이드 2: 4권씩 묶습니다. -->
+            <div class="carousel-item">
+              <div class="book-list">
+
+                <!-- 도서 5: 이미지 경로와 제목을 함께 수정하세요. -->
+                <figure class="book-item">
+                  <img src="assets/bestsellers/img5.jpeg" alt="시간의 계곡 표지">
+                  <figcaption>시간의 계곡</figcaption>
+                </figure>
+
+                <!-- 도서 6: 이미지 경로와 제목을 함께 수정하세요. -->
+                <figure class="book-item">
+                  <img src="assets/bestsellers/img6.jpeg" alt="인간 실격 표지">
+                  <figcaption>인간 실격</figcaption>
+                </figure>
+
+                <!-- 도서 7: 이미지 경로와 제목을 함께 수정하세요. -->
+                <figure class="book-item">
+                  <img src="assets/bestsellers/img7.jpeg" alt="노르웨이의 숲 표지">
+                  <figcaption>노르웨이의 숲</figcaption>
+                </figure>
+
+                <!-- 도서 8: 이미지 경로와 제목을 함께 수정하세요. -->
+                <figure class="book-item">
+                  <img src="assets/bestsellers/img8.jpeg" alt="정원의 마법사 표지">
+                  <figcaption>정원에 대하여</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <!-- 슬라이드 3: 4권씩 묶습니다. -->
+            <div class="carousel-item">
+              <div class="book-list">
+
+                <!-- 도서 9: 이미지 경로와 제목을 함께 수정하세요. -->
+                <figure class="book-item">
+                  <img src="assets/bestsellers/img9.jpeg" alt="네 칼이 센가, 내 칼이 센가 표지">
+                  <figcaption>네 칼이 센가, 내 칼이 센가</figcaption>
+                </figure>
+
+                <!-- 도서 10: 이미지 경로와 제목을 함께 수정하세요. -->
+                <figure class="book-item">
+                  <img src="assets/bestsellers/img10.jpeg" alt="새벽의 사원 표지">
+                  <figcaption>새벽의 사원</figcaption>
+                </figure>
+
+                <!-- 도서 11: 이미지 경로와 제목을 함께 수정하세요. -->
+                <figure class="book-item">
+                  <img src="assets/bestsellers/img11.jpeg" alt="위싱머신 표지">
+                  <figcaption>위싱머신</figcaption>
+                </figure>
+
+                <!-- 도서 12: 이미지 경로와 제목을 함께 수정하세요. -->
+                <figure class="book-item">
+                  <img src="assets/bestsellers/img12.jpeg" alt="모순 표지">
+                  <figcaption>모순</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <!-- 요구사항에 따라 Next 컨트롤만 만듭니다. -->
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#bestsellerCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">다음 도서</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-8 col-lg-7">
+    <div class="card shadow-sm border-0 p-4 bg-white">
+      <h2 class="fw-bold mb-1">쓰레드 작성</h2>
+      <p class="text-muted mb-4">도서: <strong>{{ book.title }}</strong> ({{ book.author }})</p>
+      <form action="{% url 'books:thread_create' book.pk %}" method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        <div class="mb-3">
+          <label for="{{ form.title.id_for_label }}" class="form-label fw-semibold">제목</label>
+          {{ form.title }}
+          {% if form.title.errors %}<div class="text-danger small">{{ form.title.errors }}</div>{% endif %}
+        </div>
+        <div class="mb-3">
+          <label for="{{ form.content.id_for_label }}" class="form-label fw-semibold">내용</label>
+          {{ form.content }}
+          {% if form.content.errors %}<div class="text-danger small">{{ form.content.errors }}</div>{% endif %}
+        </div>
+        <div class="mb-4">
+          <label for="{{ form.reading_date.id_for_label }}" class="form-label fw-semibold">독서일</label>
+          {{ form.reading_date }}
+          {% if form.reading_date.errors %}<div class="text-danger small">{{ form.reading_date.errors }}</div>{% endif %}
+        </div>
+        <div class="d-flex justify-content-end gap-2">
+          <a href="{% url 'books:detail' book.pk %}" class="btn btn-light px-3">취소</a>
+          <button type="submit" class="btn btn-success px-4 fw-semibold">작성</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock content %}

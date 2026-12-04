@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row">
+  <div class="col-md-8 mx-auto">
+    <h1 class="mb-3">{{ person.username }}님의 프로필</h1>
+    <hr>
+    <p>아이디: {{ person.username }}</p>
+    <p>이메일: {{ person.email|default:"-" }}</p>
+    <p>이름: {{ person.get_full_name_kr|default:"-" }}</p>
+    <p>성별: {{ person.get_gender_display|default:"-" }}</p>
+    <p>나이: {{ person.age|default:"-" }}</p>
+    <p>주간 평균 독서 시간: {% if person.weekly_avg_reading_time %}{{ person.weekly_avg_reading_time }}시간{% else %}-{% endif %}</p>
+    <p>연간 독서량: {% if person.annual_reading_amount %}{{ person.annual_reading_amount }}권{% else %}-{% endif %}</p>
+    <p>관심 장르: {{ person.get_genres_display|default:"-" }}</p>
+
+    {% comment %} F419 : 회원정보 수정 · 회원탈퇴는 본인 프로필에서만 노출 {% endcomment %}
+    {% if request.user == person %}
+      <div class="d-flex gap-2">
+        <a href="{% url 'accounts:update' %}" class="btn btn-secondary btn-sm">회원정보 수정</a>
+        {% comment %} F410 : 회원탈퇴는 POST 요청으로만 {% endcomment %}
+        <form action="{% url 'accounts:delete' %}" method="POST" onsubmit="return confirm('정말 탈퇴하시겠습니까?');">
+          {% csrf_token %}
+          <button type="submit" class="btn btn-danger btn-sm">회원탈퇴</button>
+        </form>
+      </div>
+    {% endif %}
+    <hr>
+    <a href="{% url 'books:index' %}" class="btn btn-primary btn-sm">Back</a>
+  </div>
+</div>
+{% endblock content %}

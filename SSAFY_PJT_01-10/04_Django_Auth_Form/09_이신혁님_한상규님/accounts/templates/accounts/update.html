@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row">
+  <div class="col-md-6 mx-auto">
+    <h1 class="mb-4">회원정보 수정</h1>
+    <form action="{% url 'accounts:update' %}" method="POST">
+      {% csrf_token %}
+      {% include 'form_fields.html' %}
+      {% comment %} F411 : 회원정보 수정 페이지에서 비밀번호 변경으로 이동 {% endcomment %}
+      <p><a href="{% url 'accounts:change_password' %}">비밀번호 변경</a></p>
+      <button type="submit" class="btn btn-primary">저장</button>
+      <a href="{% url 'accounts:profile' user.username %}" class="btn btn-secondary">취소</a>
+    </form>
+  </div>
+</div>
+{% endblock content %}

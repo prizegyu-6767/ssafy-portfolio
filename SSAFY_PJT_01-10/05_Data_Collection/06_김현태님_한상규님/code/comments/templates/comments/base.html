@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}05-pjt{% endblock %}</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, "Noto Sans KR", sans-serif; background: #f5f7fa; color: #202632; }
+    a { color: #1769aa; text-decoration: none; }
+    .top { background: #202632; color: white; padding: 18px 0; }
+    .wrap { width: min(1100px, 92%); margin: 0 auto; }
+    .card { background: white; border: 1px solid #dde3ea; border-radius: 12px; padding: 22px; margin: 22px 0; box-shadow: 0 2px 8px rgba(0,0,0,.04); }
+    input { width: 100%; padding: 13px; border: 1px solid #bcc7d3; border-radius: 8px; font-size: 16px; }
+    button { padding: 12px 20px; margin-top: 12px; border: 0; border-radius: 8px; background: #1769aa; color: white; font-size: 15px; cursor: pointer; }
+    .msg { padding: 12px; border-radius: 8px; margin: 12px 0; background: #fff3cd; }
+    .errorlist { color: #c62828; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .metric { padding: 14px; background: #f5f8fb; border-radius: 8px; }
+    ol { padding-left: 24px; }
+    li { margin-bottom: 8px; line-height: 1.45; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border-bottom: 1px solid #e2e7ed; padding: 10px; text-align: left; vertical-align: top; }
+    .stage { display: inline-block; font-size: 12px; padding: 3px 7px; border-radius: 6px; background: #eef3f7; margin-right: 7px; }
+    .muted { color: #6d7785; }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap"><strong>05-pjt 데이터 크롤링 프로젝트</strong></div></header>
+  <main class="wrap">
+    {% for message in messages %}<div class="msg">{{ message }}</div>{% endfor %}
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

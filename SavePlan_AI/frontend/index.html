@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SavePlan AI — 대화</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>💰 SavePlan AI</h1>
+    <nav><a class="active" href="index.html">대화</a><a href="plans.html">저장한 계획</a></nav>
+  </header>
+  <div id="banner" hidden></div>
+
+  <main class="chat">
+    <section class="panel">
+      <h2>목표 금액 저축 플래너</h2>
+      <div id="messages">
+        <div class="msg bot">목표 금액, 저축 기간, 월 납입 여력을 알려주세요.
+예) 2년 안에 1,200만원 모으고 싶어. 월 50만원까지 가능해. 판교에서 금요일 오후에 상담받을래
+
+※ 금융감독원 공시 자료로 조건에 맞는 상품을 조회해 드리며, 전문가의 조언을 대신하지 않습니다.</div>
+      </div>
+      <div class="chips" id="chips"></div>
+      <form id="chat-form">
+        <input id="input" autocomplete="off" placeholder="메시지를 입력하세요" maxlength="2000">
+        <button id="send" type="submit">보내기</button>
+      </form>
+    </section>
+
+    <aside class="panel">
+      <h2>실행 과정</h2>
+      <ul id="timeline"><li class="empty">요청을 보내면 단계와 Tool 호출 이력이 여기에 표시됩니다.</li></ul>
+    </aside>
+  </main>
+
+  <dialog id="save-dialog">
+    <form method="dialog" id="save-form">
+      <h3 style="margin-top:0">계획 저장</h3>
+      <p id="save-summary" style="font-size:13px;color:#5b657a"></p>
+      <div class="editform">
+        <label>방문(가입 예정) 날짜 *<input type="date" id="s-date" required></label>
+        <label>시작 시각<input type="time" id="s-start"></label>
+        <label>종료 시각<input type="time" id="s-end"></label>
+      </div>
+      <div style="display:flex;gap:8px;justify-content:flex-end">
+        <button type="button" class="ghost" id="s-cancel">취소</button>
+        <button type="submit" id="s-ok">저장</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="js/api.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>

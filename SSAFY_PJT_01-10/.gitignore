@@ -1,0 +1,28 @@
+# 비밀 정보
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Python / 가상환경
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Django 실행 산출물
+db.sqlite3
+db.sqlite3-journal
+*.sqlite3
+media/
+*.log
+recommend_cache/
+
+# 에디터 / OS
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini

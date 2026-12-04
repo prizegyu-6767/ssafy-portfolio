@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row">
+  <div class="col-md-8 mx-auto">
+    <h1 class="mb-4">도서 수정 페이지</h1>
+    {% comment %} F415 : instance 로 만든 폼이라 이전 데이터가 미리 채워져 있음 {% endcomment %}
+    <form action="{% url 'books:update' book.pk %}" method="POST">
+      {% csrf_token %}
+      {% include 'form_fields.html' %}
+      <button type="submit" class="btn btn-primary">제출</button>
+      <a href="{% url 'books:detail' book.pk %}" class="btn btn-secondary">취소</a>
+    </form>
+  </div>
+</div>
+{% endblock content %}

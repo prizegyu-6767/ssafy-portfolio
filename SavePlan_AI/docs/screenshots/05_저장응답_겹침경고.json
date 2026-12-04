@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "data": {
+    "plan_id": 4,
+    "conflict_warning": {
+      "message": "같은 날짜에 시간이 겹치는 계획이 1건 있습니다.",
+      "conflicts": [
+        {
+          "plan_id": 3,
+          "bank_name": "수협은행",
+          "region": "판교",
+          "start_time": "00:00",
+          "end_time": "12:00"
+        }
+      ]
+    },
+    "business_day_warning": {
+      "message": "2026-11-21은 주말입니다. 영업점 방문이 어려울 수 있습니다."
+    }
+  },
+  "error": null
+}

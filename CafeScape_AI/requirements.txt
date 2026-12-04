@@ -1,0 +1,27 @@
+# -*- coding: utf-8 -*-
+# 2회차 라이브 실습(Streamlit) 의존성 — 요구사항정의서 고정 버전 기준
+#
+#     pip install -r requirements.txt
+#
+# 카페 RAG 앱은 ChromaDB와 OpenAI SDK를 사용합니다.
+# 오후에 프로젝트로 넘어갈 때 프로젝트 requirements.txt를 추가로 설치한다.
+
+# 1~7단계 (Streamlit)
+streamlit==1.62.0
+
+# 0단계 · 5단계부터 — LLM 호출
+langchain-openai==1.4.3
+langchain-core==1.6.0        # 프로젝트 requirements와 같은 버전으로 고정 (오후에 다시 설치할 때 버전이 바뀌지 않게)
+python-dotenv==1.2.3
+
+# 8단계 — 위키백과 API 샘플
+requests==2.34.2
+
+# 카페 RAG 프로젝트 (첨부 환경에서 확인한 버전)
+chromadb==1.5.9
+openai==2.54.0
+
+# 공통 retrieve/generate 그래프 및 별도 웹 화면
+langgraph==1.2.16
+fastapi==0.161.1
+uvicorn==0.54.0

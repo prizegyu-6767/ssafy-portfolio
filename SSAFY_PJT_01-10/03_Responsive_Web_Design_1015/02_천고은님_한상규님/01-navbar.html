@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ThRead - Navbar &amp; Hero</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    >
+    <style>
+      /* 폰트 정의 */
+      @font-face {
+        font-family: "SBAggro_L";
+        src: url("assets/fonts/SBAggroOTF_L.ttf") format("truetype");
+      }
+
+      @font-face {
+        font-family: "GmarketSansTTFMedium";
+        src: url("assets/fonts/GmarketSansTTFMedium.ttf") format("truetype");
+      }
+
+      /* Navbar 관련 스타일 */
+
+      /* Hero 섹션 관련 스타일 */
+      .hero-section {
+        min-height: 80vh;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: #fff;
+      }
+
+      .hero-section img.hero-img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+      }
+
+      .hero-overlay {
+        background: rgba(0, 0, 0, 0.5);
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1;
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 3;
+      }
+
+      .hero-title {
+        font-family: "GmarketSansTTFMedium";
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        background: rgba(74, 74, 74, 0.6);
+        border-radius: 0.2rem;
+        padding: 0 1rem;
+      }
+
+      .hero-subtitle {
+        font-weight: 700;
+        font-size: 1.5rem;
+      }
+
+      .hero-subtitle .th {
+        color: #fff;
+        font-family: "GmarketSansTTFMedium";
+      }
+
+      .hero-subtitle .read {
+        color: #fe4a51;
+        font-family: "GmarketSansTTFMedium";
+      }
+
+      @media (max-width: 575.98px) {
+        .d-412-break {
+          display: block;
+        }
+      }
+
+      /* F301: Hero 위의 투명 Navbar. sm 기준은 576px입니다. */
+      .navbar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        background: transparent;
+      }
+
+      .navbar-brand {
+        font-family: "GmarketSansTTFMedium", sans-serif;
+      }
+
+      .th {
+        color: #fff;
+      }
+
+      .read {
+        color: #fe4a51;
+      }
+
+      /* 링크와 button의 너비를 통일해야 모바일 text-align이 같게 적용됩니다. */
+      .navbar .nav-link {
+        display: block;
+        width: 100%;
+        text-align: inherit;
+        color: #fff;
+        font-family: "SBAggro_L", sans-serif;
+      }
+
+      .navbar .nav-link:hover,
+      .navbar .nav-link:focus {
+        color: #fe4a51;
+      }
+
+      .navbar button.nav-link {
+        border: 0;
+        background: transparent;
+      }
+
+      /* br 요소를 모바일에서만 표시합니다. */
+      .mobile-break {
+        display: none;
+      }
+
+      @media (max-width: 575.98px) {
+        .mobile-break {
+          display: block;
+        }
+        .hero-title {
+          font-size: 1.8rem;
+        }
+        .navbar-collapse {
+          text-align: right;
+        }
+        .navbar-nav .nav-item {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- 1. Navbar 섹션: 아래의 주석을 참고하여 Bootstrap Navbar 컴포넌트를 사용하여 구현할 것 -->
+
+    <!-- F301: navbar-expand-sm으로 576px 미만에서 메뉴가 접힙니다. -->
+    <nav class="navbar navbar-expand-sm navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="06-main.html">
+          <span class="th">Th</span><span class="read">Read</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarMenu"
+          aria-controls="navbarMenu"
+          aria-expanded="false"
+          aria-label="메뉴 열기"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarMenu">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="06-main.html#popular-threads">쓰레드</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="06-main.html#genre-books">도서 검색</a>
+            </li>
+
+            <!-- 별도 마이 페이지는 필수 요구사항에 없어 연결하지 않았습니다. -->
+            <li class="nav-item">
+              <span class="nav-link">마이 페이지</span>
+            </li>
+            <li class="nav-item">
+              <button class="nav-link" type="button" data-bs-toggle="modal" data-bs-target="#logoutModal">로그아웃</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 2. Hero 섹션 -->
+    <section class="hero-section">
+      <img src="assets/nav/hero_image.jpg" alt="Hero Image" class="hero-img">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">
+          AI 기반 도서 분석 및<br class="mobile-break"> 창작 지원 통합 솔루션 서비스
+        </h1>
+        <div class="hero-subtitle">
+          <span class="th">Th</span><span class="read">Read</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- F308: X, 취소, 로그아웃, 배경 클릭 모두 Bootstrap이 처리합니다. -->
+    <div
+      class="modal fade"
+      id="logoutModal"
+      tabindex="-1"
+      aria-labelledby="logoutTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <h2 class="modal-title fs-5" id="logoutTitle">로그아웃 확인</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="닫기"></button>
+          </div>
+          <div class="modal-body text-center">정말 로그아웃 하시겠습니까?</div>
+          <div class="modal-footer justify-content-center border-0">
+            <button type="button" class="btn btn-outline-danger" data-bs-dismiss="modal">취소</button>
+
+            <!-- 실제 인증 처리는 이번 HTML 과제 범위에 포함하지 않습니다. -->
+            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">로그아웃</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

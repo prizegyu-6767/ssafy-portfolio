@@ -1,0 +1,17 @@
+{% for comment in comments %}
+  <div id="comment-{{ comment.pk }}" class="comment-item d-flex flex-row align-items-baseline gap-2 mb-2">
+    <p class="comment-content mb-0">{{ comment.content }}</p>
+    <small><a href="{% url 'accounts:profile' comment.user.username %}">({{ comment.user.username }})</a></small>
+    <small class="text-body-secondary">{{ comment.created_at|date:"Y.m.d H:i" }}</small>
+    {% if comment.user == user %}
+      <button
+        type="button"
+        class="btn btn-sm btn-outline-danger"
+        data-action="comment-delete"
+        data-url="{% url 'books:delete_comment' book.pk comment.pk %}"
+      >삭제</button>
+    {% endif %}
+  </div>
+{% empty %}
+  <p id="no-comments">작성된 댓글이 없습니다.</p>
+{% endfor %}

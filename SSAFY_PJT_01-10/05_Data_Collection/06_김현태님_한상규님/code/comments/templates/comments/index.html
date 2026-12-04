@@ -1,0 +1,31 @@
+{% extends 'comments/base.html' %}
+{% block title %}회사 검색 | 05-pjt{% endblock %}
+{% block content %}
+<section class="card">
+  <h1>토스증권 커뮤니티 댓글 수집</h1>
+  <p class="muted">회사명 일부를 입력하면 검색 결과 최상단 종목을 선택하고 댓글 20개를 수집합니다.</p>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">크롤링 시작</button>
+  </form>
+</section>
+
+{% if recent_results %}
+<section class="card">
+  <h2>최근 실행 결과</h2>
+  <table>
+    <thead><tr><th>실제 종목명</th><th>입력값</th><th>생성일시</th></tr></thead>
+    <tbody>
+    {% for item in recent_results %}
+      <tr>
+        <td><a href="{% url 'comments:result_detail' item.pk %}">{{ item.actual_company_name }}</a></td>
+        <td>{{ item.query_company }}</td>
+        <td>{{ item.created_at|date:'Y-m-d H:i:s' }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endif %}
+{% endblock %}

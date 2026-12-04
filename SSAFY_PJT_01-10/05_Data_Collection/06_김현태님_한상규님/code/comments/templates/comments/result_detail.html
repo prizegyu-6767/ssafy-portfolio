@@ -1,0 +1,59 @@
+{% extends 'comments/base.html' %}
+{% block title %}{{ result.actual_company_name }} 결과{% endblock %}
+{% block content %}
+<section class="card">
+  <a href="{% url 'comments:index' %}">← 새 검색</a>
+  <h1>{{ result.actual_company_name }}</h1>
+  <p>검색어: {{ result.query_company }} / 종목코드: {{ result.stock_code|default:'-' }}</p>
+  <p class="muted">생성일시: {{ result.created_at|date:'Y-m-d H:i:s' }}</p>
+
+  <div class="grid">
+    <div class="metric"><b>원본</b><br>{{ result.raw_comments|length }}개</div>
+    <div class="metric"><b>정제</b><br>{{ result.cleaned_comments|length }}개</div>
+    <div class="metric"><b>증강</b><br>{{ result.augmented_comments|length }}개</div>
+    <div class="metric"><b>통합</b><br>{{ result.integrated_records|length }}개</div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>IQR 임계값</h2>
+  <table>
+    <tr><th>Q1</th><td>{{ result.iqr_info.q1 }}</td><th>Q3</th><td>{{ result.iqr_info.q3 }}</td></tr>
+    <tr><th>IQR</th><td>{{ result.iqr_info.iqr }}</td><th>적용 범위</th><td>{{ result.iqr_info.lower }} ~ {{ result.iqr_info.upper }}</td></tr>
+    <tr><th>고정 길이 기준</th><td colspan="3">{{ result.iqr_info.fixed_min }} ~ {{ result.iqr_info.fixed_max }}자</td></tr>
+  </table>
+</section>
+
+<section class="card">
+  <h2>AI 댓글 요약</h2>
+  {% if result.summary_text %}
+    <p style="line-height: 1.8; white-space: pre-line;">{{ result.summary_text }}</p>
+  {% else %}
+    <p class="muted">요약 결과가 없습니다.</p>
+  {% endif %}
+</section>
+
+<div class="grid">
+  <section class="card">
+    <h2>원본 댓글</h2>
+    <ol>{% for text in result.raw_comments %}<li>{{ text }}</li>{% empty %}<li>없음</li>{% endfor %}</ol>
+  </section>
+  <section class="card">
+    <h2>정제 댓글</h2>
+    <ol>{% for text in result.cleaned_comments %}<li>{{ text }}</li>{% empty %}<li>없음</li>{% endfor %}</ol>
+  </section>
+  <section class="card">
+    <h2>증강 댓글</h2>
+    <ol>{% for text in result.augmented_comments %}<li>{{ text }}</li>{% empty %}<li>없음</li>{% endfor %}</ol>
+  </section>
+</div>
+
+<section class="card">
+  <h2>통합 결과</h2>
+  <ol>
+    {% for record in result.integrated_records %}
+      <li><span class="stage">{{ record.stage }}</span>{{ record.text }}</li>
+    {% empty %}<li>없음</li>{% endfor %}
+  </ol>
+</section>
+{% endblock %}

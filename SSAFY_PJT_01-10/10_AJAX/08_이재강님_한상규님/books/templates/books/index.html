@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block content %}
+  <h1>메인 페이지</h1>
+
+  <!-- F1004 카테고리 필터 메뉴 -->
+  <nav class="mb-3" aria-label="도서 분류">
+    <ul class="list-inline mb-0" id="category-filter">
+      <li class="list-inline-item mb-2">
+        <a href="{% url 'books:index' %}"
+           class="category-link btn btn-sm rounded-pill {% if not selected_category %}btn-success active{% else %}btn-outline-success{% endif %}"
+           data-category-id=""
+           {% if not selected_category %}aria-current="true"{% endif %}>전체</a>
+      </li>
+      {% for category in categories %}
+        <li class="list-inline-item mb-2">
+          <a href="{% url 'books:index' %}?category={{ category.pk }}"
+             class="category-link btn btn-sm rounded-pill {% if selected_category.pk == category.pk %}btn-success active{% else %}btn-outline-success{% endif %}"
+             data-category-id="{{ category.pk }}"
+             {% if selected_category.pk == category.pk %}aria-current="true"{% endif %}>{{ category.name }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  </nav>
+
+  <div class="d-flex justify-content-between align-items-center">
+    <small style="color: #888;">
+      ※ 도서 DB 제공 : 알라딘 인터넷서점(www.aladin.co.kr)
+    </small>
+    <small class="text-body-secondary" aria-live="polite">
+      <span id="books-category">{% if selected_category %}{{ selected_category.name }}{% else %}전체{% endif %}</span>
+      · 총 <span id="books-count">{{ books_count }}</span>권
+    </small>
+  </div>
+
+  <!-- 도서 목록 컨테이너 -->
+  <div class="row row-cols-1 row-cols-md-3 g-4 mt-2 mb-4" id="books-list" data-url="{% url 'books:filter_category' %}">
+{% include "books/cards.html" %}
+  </div>
+{% endblock content %}
